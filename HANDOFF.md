@@ -1,21 +1,28 @@
 # Handoff: design-taste skill (for Neon)
 
 ## Status
-The first full version is built and pushed to private `shashankanil/design-skill` (see README.md for layout). Shashank said he will get the skill rewritten; the repo holds everything for that. The update job is live as a Grok Bot routine every two days at 23:00 IST (see README.md).
+The `design-taste` skill has been rewritten and cleaned up (`SKILL.md`, `README.md`, `taste-log.md`) on top of the 6 Dec 2026 build in private `shashankanil/design-skill`. The update job is live as a Grok Bot routine every two days at 23:00 IST (see `README.md`).
+
+### Changes applied in this rewrite
+- Stripped hardcoded machine paths (`/workspace/design-skill`), `GH_TOKEN` workarounds, and repo-maintenance notes out of `SKILL.md` and moved them to `README.md`.
+- Split `SKILL.md` into explicit **Build mode** and **Review mode** workflows, added a **Task-to-Rule Routing** table, and prioritized reading card text before opening media/keyframes.
+- Tightened rule boundaries (explicit *When to skip* on R1 and R5/R6/Never balance) and replaced inline URL clutter with compact card IDs + a structured **Card Index** preserving all IDs, local paths, and attribution URLs.
+- Standardized the 17-tag **Core tag vocabulary** in `README.md` and `SKILL.md`, and separated Shashank's active override picks from author reference picks in `taste-log.md`.
+- Documented lightweight skill installation (excluding raw `.mp4` videos) and Git LFS guidance for scaling past ~25–30 cards.
 
 ## What counts
 Only actual design examples: a UI, motion, visual, layout, type, brand or product design that the post itself SHOWS and that is worth copying. Skip announcements, lists of tools/skills/plugins, design-model news, DIY hacks, tutorials and opinion without a shown design. Skipped posts are listed in `sources.md` ("Skipped (not an example)"): @skirano Juice-1 (2128907172826288167), both @samuelbushii skill lists (2128508141612519484, 2126343336160055689), the cat video (2127680176507281703, excluded by Shashank), and, cut on the 6 Dec strict re-audit after viewing their keyframes: @RjeyTech notch question (1448282300945416193), @Wilf_Lin DIY laptop dock (2125963673420079234), @PrajwalTomar_ opinion/tutorial (2010358938693427673).
 
 ## Self-contained repo (Shashank's rule, 6 Dec 2026)
-Other agents cannot open X links or many web links. Every card must carry, inside the repo: the post's full text, author thread replies, quoted post text, a tweet screenshot (`examples/media/<handle>-<id>-tweet.png`), all photos, the video as mp4 plus keyframes, and `snapshots/` copies of every linked page. Links are attribution only. The nightly job must do all of this for each new card (checklist in README.md, scripts in `tools/`).
+Other agents cannot open X links or many web links. Every card must carry, inside the repo: the post's full text, author thread replies, quoted post text, a tweet screenshot (`examples/media/<handle>-<id>-tweet.png`), all photos, the video as mp4 plus keyframes, and `snapshots/` copies of every linked page. Links are attribution only. The nightly job must do all of this for each new card (checklist in `README.md`, scripts in `tools/`).
 
 ## Goal
-`design-taste`: an agent skill that learns from Shashank's X bookmarks (X: @shashankmay6, id 1192112192285368325). A nightly job reads new bookmarks, writes example cards and proposes rule changes.
+`design-taste`: an agent skill that learns from Shashank's X bookmarks (X: @shashankmay6, id 1192112192285368325). A scheduled job reads new bookmarks, writes example cards and proposes rule changes.
 
 ## Decisions
-- Hybrid: short `SKILL.md`; each taste rule backed by 2+ example cards; single-example ideas go in Watching; Never (anti-slop) list; pre-ship checklist.
+- Hybrid: concise runtime `SKILL.md`; each taste rule backed by 2+ example cards; single-example ideas go in Watching; Never (anti-slop) list; pre-ship checklist; Card Index.
 - Cards in `examples/` (look, what to steal, where it applies, tags, media, snippets marked as reconstructions).
-- `taste-log.md` for A-or-B picks (outranks bookmark rules).
+- `taste-log.md` for A-or-B picks (Shashank's active picks outrank bookmark rules; author picks are reference-only).
 - Update job every two days at 23:00 IST (live, Grok Bot routine): pull new bookmarks, write cards, open a PR to `main` with rule proposals for Shashank; never merge; quiet when nothing is new; `state.json` holds processed ids.
 
 ## What is built (6 Dec 2026)
@@ -41,15 +48,15 @@ Other agents cannot open X links or many web links. Every card must carry, insid
 - **Dates:** always Asia/Calcutta (IST). `created_at` from X is UTC.
 - **Don't invent** posts, numbers or code authorship. Vendor benchmark claims (Juice-1) are claims.
 
-## Open questions for Neon (and Shashank)
+## Open questions (remaining)
 
-1. Should the nightly job run in Grok Bot as a routine, a GitHub Action, or both? Where do X credentials live?
-2. If the PR is rejected, should the job remember that (a `rejected` list) so it doesn't re-propose?
-3. Do older Nov design posts that were only liked (not bookmarked) belong as cards? The brief says bookmarks only; confirm.
+1. Should the update job run in Grok Bot as a routine, a GitHub Action, or both? Where do X credentials live?
+2. If a PR is rejected, should the job record that in a `rejected` list so it doesn't re-propose?
+3. Do older Nov design posts that were only liked (not bookmarked) belong as cards?
 4. Should a card's code snippet be required for every motion/component post, or only when a rule needs it?
-5. How are tags kept consistent (fixed vocabulary in README vs free-form)?
-6. How should Shashank's own A-or-B picks in `taste-log.md` weigh against bookmark-derived rules when they disagree?
-7. Cap on repo size: images are ≤ 400 KB each; is Git LFS wanted if the library grows?
+5. When should Git LFS be turned on for `**/*.mp4` (recommended once the library reaches ~25–30 cards)?
 
-## 7. Next
-1. Rewrite SKILL.md/README (Neon). 2. (Done 6 Dec: videos watched via keyframes and cards rewritten.) 3. Decide whether the update job should also exist as a GitHub Action (it runs as a Grok Bot routine today). 4. Promote Watching items when a second example arrives.
+## Next
+1. Populate `taste-log.md` as Shashank makes A/B picks.
+2. Decide whether the update job should also exist as a GitHub Action (currently a Grok Bot routine).
+3. Promote Watching items when a second agreeing example arrives.

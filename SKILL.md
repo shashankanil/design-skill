@@ -1,82 +1,117 @@
 ---
 name: design-taste
-description: Use when building or reviewing any UI, landing page, app chrome, motion or visual asset, to apply taste rules learned from Shashank's bookmarked design examples.
+description: Use when building or reviewing any UI, landing page, app chrome, motion, or visual asset to apply taste rules, anti-slop guardrails, and pre-ship checks learned from Shashank's bookmarked design examples.
 ---
 
 # design-taste
 
-Rules here come from design examples Shashank bookmarked on X. Source of truth: private repo `shashankanil/design-skill` (clone at `/workspace/design-skill`); relative paths below (`examples/`, `snapshots/`, `taste-log.md`, `sources.md`) are in that repo. If the clone is missing, `env -u GH_TOKEN gh repo clone shashankanil/design-skill /workspace/design-skill`. Every rule is backed by 2+ example cards in `examples/`.
+Taste rules distilled from real UI, motion, typography, and brand examples curated in this skill (`examples/`, `snapshots/`, `taste-log.md`). Every rule is backed by 2+ example cards.
 
-**Everything needed is in this repo; do not rely on following links.** Each card holds the post's full text, the author's thread replies, any quoted post, a screenshot of the tweet, every photo, the video (mp4) with keyframes, and local copies of the linked pages (`snapshots/`). URLs are attribution only, and many agents cannot open X links anyway.
+**Everything needed is stored locally.** Each card contains the full post text, author thread replies, quoted post, tweet screenshot, photos, video keyframes, and local snapshots of linked pages (`snapshots/`). Treat external URLs as attribution only—do not rely on opening them.
 
-## What counts
-Only actual design examples: a UI, motion, visual, layout, type, brand or product design that is shown in the post and can be learned from. Announcements, tool/skill/plugin lists, design-model news, DIY hacks, tutorials and opinion without a shown design are not examples (see `sources.md`, "Skipped (not an example)").
+## 1. Workflow
 
-## 1. How to use
-1. Name what you are making, then find cards by tag:
-   `grep -l "tags:.*dither" examples/*.md` (also: `dark`, `light`, `landing-page`, `tool-ui`, `app-shell`, `motion`, `component`, `branding`, `typography`, `texture`, `3d`, `hero`, `destructive-action`, `data-viz`, `waveform`, `line-art`).
-2. Open the matching card, then its media: the tweet screenshot (`examples/media/<handle>-<id>-tweet.png`), the video (`examples/media/video/*.mp4`) and keyframes (`examples/media/keyframes/`), the photos in `examples/media/`. Read "The look and motion", "What to steal", "Where it applies". Linked pages are in `snapshots/` (see `snapshots/README.md`).
-3. Apply the rules below; say which card ids you borrowed from.
-4. Snippets in cards are reconstructions unless a card says "from the author's open skill"; they are not the authors' code.
-5. Read `taste-log.md` for Shashank's own A/B picks; they outrank anything here.
+### Build mode (creating or redesigning UI)
+1. **Route your task**: Pick the matching row in the [Task-to-Rule Routing](#2-task-to-rule-routing) table, or find cards by core tag:
+   `grep -l "tags:.*<tag>" examples/*.md`
+   (Core tags: `dither`, `dark`, `light`, `landing-page`, `tool-ui`, `app-shell`, `motion`, `component`, `branding`, `typography`, `texture`, `3d`, `hero`, `destructive-action`, `data-viz`, `waveform`, `line-art`.)
+2. **Check `taste-log.md`**: Read the **Shashank's picks** table first. Any explicit pick there outranks bookmark-derived rules below. (Ignore rows under *Author reference picks* or empty templates.)
+3. **Read matching cards (text first)**: Open the relevant `examples/*.md` cards and read **The look and motion**, **What to steal**, and **Where it applies**. Only open screenshots (`examples/media/*-tweet.png`) or keyframes (`examples/media/keyframes/*.jpg`) when visual proportions, color, or motion detail remain ambiguous—do not burn context opening raw `.mp4` files unless strictly needed.
+4. **Apply rules & guardrails**: Follow R1–R6 (respecting each rule's *When to skip* boundary) and avoid every pattern in [Never](#5-never-ai-slop-patterns). Note that code snippets inside cards are reconstructions unless explicitly marked *"from the author's open skill"*.
+5. **Verify & cite**: Run the [Pre-ship checklist](#6-pre-ship-checklist) and state which card IDs you borrowed from.
 
-## 2. Taste rules
-Each rule lists backing cards: local path first, source URL after.
+### Review mode (auditing an existing UI or PR)
+1. **Check violations first**: Scan the UI against [Never](#5-never-ai-slop-patterns) and the [Pre-ship checklist](#6-pre-ship-checklist). Flag concrete failures (layout shift on toggle, competing accents, `ease-in` entrances, invented metrics, missing reduced-motion fallbacks).
+2. **Score against R1–R6**: Identify where the UI loses hierarchy, glanceability, or motion clarity—without forcing R1 texture or R5 custom worlds onto screens where they don't belong.
+3. **Prescribe with cards**: For each major fix, cite a specific card ID from the [Card Index](#7-card-index) that demonstrates the target pattern.
+
+## 2. Task-to-Rule Routing
+
+| What you are building or reviewing | Primary rules | Start with these cards |
+| --- | --- | --- |
+| Landing page / hero section | R5, R6, R3 | `2128258242983940245`, `2125995984400654658`, `2120901935129657517` |
+| Dashboard / tool UI / usage or data summary | R2, R3, R1 | `2120782192385355974`, `2128120147001163989` |
+| App shell / sidebar / tabs / native chrome | R4, R1, R3 | `2124186265461707055`, `2105712328272675109` |
+| Confirmation / deploy / destructive action | R4, R2, R3 | `2117502283894362219`, `2128203597745934750` |
+| Interactive control / toggle / voice input | R4, R5, R1 | `2120499148252438985`, `2125331380058091832` |
+| Brand visual / launch graphic / background | R1, R5, R6 | `2120901935129657517`, `2123935510276288717` |
+
+## 3. Taste Rules
 
 ### R1. Texture is the surface
-Use dither, dot-grid, letter-grid or particle waveforms for backgrounds, bars, empty states and transitions instead of gradients or shadows. Keep text on flat panels. Give animated texture an off switch and honour `prefers-reduced-motion` (if you must cut motion, drop particles and glow first and keep the progress fill and hover states).
-Backed by: `examples/2026-12-03-_crisjav-2128203597745934750.md` (source https://x.com/_crisjav/status/2128203597745934750) (author offered a toggle) · `examples/2026-11-21-morrre_dsgn-2123935510276288717.md` (source https://x.com/morrre_dsgn/status/2123935510276288717) · `examples/2026-10-01-winglee-2105712328272675109.md` (source https://x.com/winglee/status/2105712328272675109) · `examples/2026-11-12-designbyaron-2120901935129657517.md` (source https://x.com/designbyaron/status/2120901935129657517) · `examples/2026-11-12-kshvbgde-2120782192385355974.md` (source https://x.com/kshvbgde/status/2120782192385355974) (author says drop particles and glow for reduced motion) · `examples/2026-11-25-sucodeee-2125331380058091832.md` (source https://x.com/sucodeee/status/2125331380058091832) (ASCII vs dot waveform)
+Use dither, dot-grid, letter-grid, or particle waveforms for backgrounds, progress bars, empty states, and state transitions instead of generic gradients or heavy drop shadows. Keep resting text on flat, readable panels. Always give animated texture an off switch and honor `prefers-reduced-motion` (drop particles and glow first; keep progress fills and hover states).
+- **When to skip**: Dense forms, data tables, settings pages, or plain utility screens where texture competes with scannability.
+- **Cards**: `2128203597745934750`, `2123935510276288717`, `2105712328272675109`, `2120901935129657517`, `2120782192385355974`, `2125331380058091832`
 
-### R2. Glanceable: one number or shape, then a sentence that states the consequence
-Lead with one big value or one visual, align like things, and close with a plain sentence or action ("Caches are using 46.8 GB...", "Night for London (05:00)...", "Your 412 links and 38 collections go with it.").
-Backed by: `examples/2026-11-12-kshvbgde-2120782192385355974.md` (source https://x.com/kshvbgde/status/2120782192385355974) · `examples/2026-12-02-PostiauxCharles-2128120147001163989.md` (source https://x.com/PostiauxCharles/status/2128120147001163989) · `examples/2026-11-03-kshvbgde-2117502283894362219.md` (source https://x.com/kshvbgde/status/2117502283894362219) · `examples/2026-12-03-_crisjav-2128203597745934750.md` (source https://x.com/_crisjav/status/2128203597745934750) ("24 of 24 passed", "Rollback 2.4.3, one click")
+### R2. Glanceable: one number or shape, then a sentence stating the consequence
+Lead with one large value or clear visual, align comparable items, and close with a plain-English sentence or direct action (e.g., *"Caches are using 46.8 GB..."*, *"Night for London (05:00)..."*, *"Your 412 links and 38 collections go with it."*, *"24 of 24 passed"* / *"Rollback 2.4.3, one click"*).
+- **Cards**: `2120782192385355974`, `2128120147001163989`, `2117502283894362219`, `2128203597745934750`
 
 ### R3. One element is the loudest
-On a neutral field, one hue or one high-contrast control marks the selection or the action: a blue outline on the shared slot, orange chips on grey, one orange accent per line drawing, a single white pill on a dark card. Do not add a second accent.
-Backed by: `examples/2026-12-02-PostiauxCharles-2128120147001163989.md` (source https://x.com/PostiauxCharles/status/2128120147001163989) · `examples/2026-11-12-designbyaron-2120901935129657517.md` (source https://x.com/designbyaron/status/2120901935129657517) · `examples/2026-12-03-_crisjav-2128203597745934750.md` (source https://x.com/_crisjav/status/2128203597745934750) · `examples/2026-12-03-leodev-2128258242983940245.md` (source https://x.com/leodev/status/2128258242983940245) (one orange element per drawing; one real button beside the install pill)
+On a neutral field, one hue or one high-contrast control marks the selection or primary action: a single blue outline on the shared slot, orange chips on grey, one orange accent per line drawing, or a single white pill on a dark card. Do not add a competing second accent.
+- **Cards**: `2128120147001163989`, `2120901935129657517`, `2128203597745934750`, `2128258242983940245`
 
 ### R4. Motion states a fact about the interaction
-Animate to show progress, state or stability: hold-to-delete heat, a switch that changes the scene, a toggle that leaves the tabs where they are, a waveform that turns into text, a card that resolves into its success state. Not to decorate scroll.
-Backed by: `examples/2026-11-03-kshvbgde-2117502283894362219.md` (source https://x.com/kshvbgde/status/2117502283894362219) · `examples/2026-11-11-AidiSummer-2120499148252438985.md` (source https://x.com/AidiSummer/status/2120499148252438985) · `examples/2026-11-21-diegohaz-2124186265461707055.md` (source https://x.com/diegohaz/status/2124186265461707055) · `examples/2026-11-25-sucodeee-2125331380058091832.md` (source https://x.com/sucodeee/status/2125331380058091832) · `examples/2026-12-03-_crisjav-2128203597745934750.md` (source https://x.com/_crisjav/status/2128203597745934750) · `examples/2026-11-12-kshvbgde-2120782192385355974.md` (source https://x.com/kshvbgde/status/2120782192385355974)
+Animate only to show progress, state change, or layout stability: hold-to-delete heat, a switch that changes the scene, a sidebar toggle that leaves tabs completely still (`0 px` shift), a waveform that hands off into text, or a card resolving into its success state. Never animate purely to decorate scroll.
+- **Cards**: `2117502283894362219`, `2120499148252438985`, `2124186265461707055`, `2125331380058091832`, `2128203597745934750`, `2120782192385355974`
 
 ### R5. Give the product its own world
-Build visuals from the product's subject: its vocabulary as pattern, its landscape as the control, a camera move through its setting, line art in one language, a mascot that reacts on hover. No stock hero.
-Backed by: `examples/2026-11-12-designbyaron-2120901935129657517.md` (source https://x.com/designbyaron/status/2120901935129657517) · `examples/2026-11-11-AidiSummer-2120499148252438985.md` (source https://x.com/AidiSummer/status/2120499148252438985) · `examples/2026-10-01-winglee-2105712328272675109.md` (source https://x.com/winglee/status/2105712328272675109) · `examples/2026-11-26-MengTo-2125995984400654658.md` (source https://x.com/MengTo/status/2125995984400654658) · `examples/2026-12-03-leodev-2128258242983940245.md` (source https://x.com/leodev/status/2128258242983940245)
+Build visuals from the product's actual subject: its vocabulary as pattern, its landscape as the control, a camera move through its setting, bespoke line art in one consistent language, or a mascot that reacts on hover. No stock heroes.
+- **Balance with R6 & Never**: Keep surrounding chrome quiet, and never use shaders, scroll scenes, or procedural 3D on non-software/tech/gaming sites (cafes, shops, hotels, studios, or general services).
+- **Cards**: `2120901935129657517`, `2120499148252438985`, `2105712328272675109`, `2125995984400654658`, `2128258242983940245`
 
 ### R6. Big, confident type on a quiet field
-One headline in a single face, few other elements, generous space; small pills for secondary controls.
-Backed by: `examples/2026-11-12-designbyaron-2120901935129657517.md` (source https://x.com/designbyaron/status/2120901935129657517) · `examples/2026-11-26-MengTo-2125995984400654658.md` (source https://x.com/MengTo/status/2125995984400654658) · `examples/2026-12-03-leodev-2128258242983940245.md` (source https://x.com/leodev/status/2128258242983940245)
+Use one headline in a single typeface, few competing elements, generous negative space, and small pills for secondary controls.
+- **Cards**: `2120901935129657517`, `2125995984400654658`, `2128258242983940245`
 
-## 3. Watching (one example each; promote when a second card agrees)
-- Show variants A and B side by side, labelled, and say which you picked: `examples/2026-11-25-sucodeee-2125331380058091832.md` (source https://x.com/sucodeee/status/2125331380058091832).
-- Voice waveform that hands its particles to the transcribed text: `examples/2026-11-25-sucodeee-2125331380058091832.md` (source https://x.com/sucodeee/status/2125331380058091832) (inspiration saved in `snapshots/Jakubantalik-2123457524070273426.md`).
-- Line-art isometric illustrations in one language with one orange accent replacing a 3D hero: `examples/2026-12-03-leodev-2128258242983940245.md` (source https://x.com/leodev/status/2128258242983940245).
-- Time-of-day control that re-lights a 3D scene while the UI stays fixed: `examples/2026-11-26-MengTo-2125995984400654658.md` (source https://x.com/MengTo/status/2125995984400654658).
-- Slow-motion (0.1x) annotated breakdown with a measurable label ("0 px") as the acceptance test: `examples/2026-11-21-diegohaz-2124186265461707055.md` (source https://x.com/diegohaz/status/2124186265461707055).
+## 4. Watching (single example; promote when a second card agrees)
 
-## 4. Never (AI-slop patterns)
-Sourced from skills Shashank bookmarked. The source texts are saved verbatim in `snapshots/never-sources/` (see `ATTRIBUTION.md` there for licences). Each line below was re-checked against those files on 6 Dec 2026; the file after each line names the passage.
-- Accenting a single word or phrase in a headline (one word in italic, bold or a different colour); all-caps labels; unnecessary typographic labels above content; numbered markers (01 / 02 / 03) when the content is not a sequence. `anthropic-frontend-design-SKILL.md`, "Avoid these default typographic treatments" and "Visual structure is information".
-- Default palettes and kits used without a reason: warm cream (~#F4F1EA) with a high-contrast serif and a terracotta accent (~#D97757); near-black with one acid-green or vermilion accent; broadsheet layouts with hairline rules and zero radius; identical rounded cards with one radius and the same grey shadow; template chrome (tracked ALL-CAPS eyebrow over every heading, middle-dot meta strings, "WORD — fragment" labels, tinted near-black, mono small labels, "→" on every link). The brief's own words win: if the brief asks for one of these looks, do it. Same file, "Process" (the numbered list of five clusters).
-- Fade-and-slide-up entrance on every section and hover transitions on every card. Same file, "Design principles" (motion paragraph); also `emilkowalski-skills-README.md` (remove-animations: "fade-ins on every section").
-- Tooltips that delay every time: the first tooltip delays, adjacent ones in a group open instantly with no animation. `emilkowalski-emil-design-eng-SKILL.md`, "Tooltips: skip delay on subsequent hovers".
-- Ease-in on UI motion, especially entrances. Use ease-out (strong custom curve, e.g. `cubic-bezier(0.23, 1, 0.32, 1)`); ease-in-out for things moving on screen. `emilkowalski-animate-SKILL.md` ("Never `ease-in` on UI") and `emilkowalski-emil-design-eng-SKILL.md`.
-- Pending that looks the same as active; title and button fighting for the eye (one should win); decorative pulsing dots. Impeccable's own demo lists the tells "AI beige, italic serif, side-tab, pulsing dot" and critiques "Pending looks the same as Active" and "Title and button fight for the eye. Only one should win." `impeccable-style-homepage-text.txt`.
-- Invented metrics, testimonials, logo walls or case-study counts; facts are never inferred, and a picture not supplied is a stand-in in a slot, not a made-up photo. `nutlope-hallmark-SKILL.md` (rule 8: "Never an invented metric, testimonial, logo wall or case-study count.") and `nutlope-hallmark-README.md`.
-- Shader grounds, scroll scenes and procedural 3D on pages that are not software, tech or gaming (cafes, shops, hotels, studios and other services get none); at most one effect per page, within a small WebGL-context budget, with static phone and reduced-motion fallbacks. `leonxlnx-taste-skill-SKILL.md` and `leonxlnx-taste-skill-README.md` (FAQ: "When does a page get shaders or scroll effects?").
+- Present A and B variants side by side, clearly labeled, and state which you picked (`2125331380058091832`).
+- Voice waveform that hands its particles directly into the transcribed text (`2125331380058091832`; inspiration in `snapshots/Jakubantalik-2123457524070273426.md`).
+- Isometric line-art illustrations in one consistent language with a single orange accent replacing a 3D hero (`2128258242983940245`).
+- Time-of-day control that re-lights a 3D scene while UI chrome stays fixed (`2125995984400654658`).
+- Slow-motion (0.1x) annotated breakdown with a measurable label (`0 px`) as the motion acceptance test (`2124186265461707055`).
 
-## 5. Pre-ship checklist
-- [ ] Open in a browser at about 390px and 1440px wide: no horizontal scroll, nothing clipped.
-- [ ] Toggle every collapsible panel or sidebar: nothing else moves (R4, 2124186265461707055).
-- [ ] Each decorative texture or animation has an off switch and stops under `prefers-reduced-motion` (R1).
-- [ ] Body text contrast at least 4.5:1, large text 3:1; a visible focus ring on every control.
-- [ ] One primary action per screen; pending and active states differ.
-- [ ] Entering elements use ease-out; no section-by-section fade on scroll.
-- [ ] Test empty, one item, 500 items, a 60-character name.
-- [ ] Reserve space for images and async content so layout does not shift.
-- [ ] No invented numbers, testimonials, logo walls or case-study counts; unsupplied pictures are stand-ins.
-- [ ] If the palette is a "Never" default, the brief justifies it in one sentence.
-- [ ] Name the example card ids you borrowed from.
+## 5. Never (AI-slop patterns)
 
-## 6. Maintenance note
-A rule needs 2+ agreeing cards; otherwise it goes under Watching. Only actual design examples become cards or rules (see "What counts"). Every card must be self-contained: full post text, thread replies, quoted post, tweet screenshot (`<handle>-<id>-tweet.png`), all photos, the video as mp4 with 3-6 keyframes, and a snapshot of every linked page (`snapshots/`). New bookmarks arrive as cards plus rule proposals in a PR for Shashank to review; never merge automatically. Neon will rewrite this file; keep ids, local paths and source URLs on every rule. See `HANDOFF.md` for the nightly job.
+Verified against verbatim sources in `snapshots/never-sources/` (see `snapshots/never-sources/ATTRIBUTION.md`). **The brief's own words win**: if the user explicitly requests one of these aesthetics, follow the brief and note the exception in one sentence.
+
+- **Headline gimmicks & label clutter**: Accenting a single word in a headline (one word in italic, bold, or a different color); tracked ALL-CAPS eyebrow labels above every heading; unnecessary labels above content; numbered markers (`01 / 02 / 03`) on non-sequential items. (`anthropic-frontend-design-SKILL.md`)
+- **Unmotivated default kits**: Warm cream (`~#F4F1EA`) + high-contrast serif + terracotta (`~#D97757`); near-black + acid-green or vermilion; broadsheet hairline rules with zero radius; identical rounded cards with uniform grey shadows; template chrome (middle-dot meta strings, `"WORD — fragment"` labels, mono micro-labels, `"→"` on every link). (`anthropic-frontend-design-SKILL.md`)
+- **Gratuitous scroll/hover motion**: Fade-and-slide-up entrances on every section and uniform hover lifts on every card. (`anthropic-frontend-design-SKILL.md`, `emilkowalski-skills-README.md`)
+- **Repeated tooltip delays**: Only the first tooltip in a group delays; adjacent tooltips open instantly with no animation. (`emilkowalski-emil-design-eng-SKILL.md`)
+- **`ease-in` on UI motion**: Never use `ease-in`, especially on entrances. Use strong `ease-out` (e.g., `cubic-bezier(0.23, 1, 0.32, 1)`) for entrances and `ease-in-out` for on-screen movement. (`emilkowalski-animate-SKILL.md`, `emilkowalski-emil-design-eng-SKILL.md`)
+- **Ambiguous states & competing hierarchy**: Pending states that look identical to active states; title and button fighting for attention; decorative pulsing status dots. (`impeccable-style-homepage-text.txt`)
+- **Fabricated proof**: Invented metrics, testimonials, logo walls, or case-study counts. Never infer facts; use clean stand-in slots when real photography isn't supplied. (`nutlope-hallmark-SKILL.md`, `nutlope-hallmark-README.md`)
+- **Misplaced shaders / 3D**: Shader grounds, scroll scenes, or procedural 3D on non-software/tech/gaming pages. Even when appropriate, use at most one effect per page within a small WebGL budget, with static mobile and reduced-motion fallbacks. (`leonxlnx-taste-skill-SKILL.md`, `leonxlnx-taste-skill-README.md`)
+
+## 6. Pre-ship Checklist
+
+- [ ] Tested at ~390px and 1440px wide: no horizontal scroll, nothing clipped.
+- [ ] Toggled every collapsible panel or sidebar: surrounding controls do not shift (R4, `2124186265461707055`).
+- [ ] Every decorative texture or animation has an off switch and stops under `prefers-reduced-motion` (R1).
+- [ ] Body text contrast ≥ 4.5:1, large text ≥ 3:1, and visible focus rings on every interactive control.
+- [ ] One primary action per screen; pending and active states are visually distinct.
+- [ ] Entering elements use `ease-out`; no section-by-section fade-in on scroll.
+- [ ] Checked edge states: empty, 1 item, 500 items, and a 60-character name.
+- [ ] Space is reserved for images and async content to prevent layout shift.
+- [ ] Zero invented metrics, testimonials, logo walls, or case-study counts; unsupplied images are stand-ins.
+- [ ] If any "Never" palette or pattern is used, the brief justifies it in one sentence.
+- [ ] Cited the example card IDs borrowed from.
+
+## 7. Card Index
+
+| ID | Example | Core tags | Local path | Source (attribution only) |
+| --- | --- | --- | --- | --- |
+| `2105712328272675109` | GPUI native chat app & dither empty state | `light`, `dither` | `examples/2026-10-01-winglee-2105712328272675109.md` | https://x.com/winglee/status/2105712328272675109 |
+| `2117502283894362219` | Hold-to-delete account heat & consequence copy | `light`, `motion`, `destructive-action` | `examples/2026-11-03-kshvbgde-2117502283894362219.md` | https://x.com/kshvbgde/status/2117502283894362219 |
+| `2120499148252438985` | Seasonal scene switch with sound | `light`, `component`, `motion` | `examples/2026-11-11-AidiSummer-2120499148252438985.md` | https://x.com/AidiSummer/status/2120499148252438985 |
+| `2120901935129657517` | Glyph/text pattern branding (ArkLink) | `dark`, `branding`, `typography`, `texture` | `examples/2026-11-12-designbyaron-2120901935129657517.md` | https://x.com/designbyaron/status/2120901935129657517 |
+| `2120782192385355974` | Glanceable storage scanner with pixel bars | `dark`, `tool-ui`, `data-viz`, `dither`, `motion` | `examples/2026-11-12-kshvbgde-2120782192385355974.md` | https://x.com/kshvbgde/status/2120782192385355974 |
+| `2124186265461707055` | Zero-shift sidebar toggle (app shell) | `dark`, `app-shell`, `motion` | `examples/2026-11-21-diegohaz-2124186265461707055.md` | https://x.com/diegohaz/status/2124186265461707055 |
+| `2123935510276288717` | Dither & halftone backgrounds | `texture`, `dither` | `examples/2026-11-21-morrre_dsgn-2123935510276288717.md` | https://x.com/morrre_dsgn/status/2123935510276288717 |
+| `2125331380058091832` | A/B voice input waveform to text | `dark`, `component`, `waveform`, `dither`, `motion` | `examples/2026-11-25-sucodeee-2125331380058091832.md` | https://x.com/sucodeee/status/2125331380058091832 |
+| `2125995984400654658` | Endless three.js motorcycle ride ("Cloud Pass") | `landing-page`, `3d`, `hero`, `motion` | `examples/2026-11-26-MengTo-2125995984400654658.md` | https://x.com/MengTo/status/2125995984400654658 |
+| `2128120147001163989` | Timezone meeting planner | `dark`, `tool-ui`, `data-viz` | `examples/2026-12-02-PostiauxCharles-2128120147001163989.md` | https://x.com/PostiauxCharles/status/2128120147001163989 |
+| `2128203597745934750` | Dither wave state transitions on dark cards | `dark`, `dither`, `texture`, `motion` | `examples/2026-12-03-_crisjav-2128203597745934750.md` | https://x.com/_crisjav/status/2128203597745934750 |
+| `2128258242983940245` | Instabox landing-page redesign (line art) | `dark`, `landing-page`, `hero`, `line-art` | `examples/2026-12-03-leodev-2128258242983940245.md` | https://x.com/leodev/status/2128258242983940245 |
