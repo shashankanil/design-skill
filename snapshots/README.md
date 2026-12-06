@@ -1,0 +1,24 @@
+# snapshots/
+
+Local copies of every page a bookmarked post or card links to, so an agent never has to open a link. Each `.md` has the source URL, fetch date (6 Dec 2026, IST) and the page's text; pages that need JavaScript were rendered in headless Chrome and also have a 1440x900 screenshot in `media/`. Posts linked from other posts (inspiration, quoted posts) are saved with their video (`media/*.mp4`, 720p) and keyframes (`media/keyframes/`).
+
+| File | What | Used by |
+|---|---|---|
+| threeui-cloud-pass.md | Cloud Pass landing page (rendered; the HTML is only a loader) | MengTo card |
+| mengto-skill-scroll-fisheye-dolly-zoom.md, mengto-skill-endless-riding-parallax.md, mengto-skill-ride-particles-and-clouds.md | MengTo's three open skills, full SKILL.md text (MIT) | MengTo card |
+| hi_personality-2123931908027646007.md | "feeling free" video quoted by MengTo (+ mp4, keyframes) | MengTo card |
+| designcode-io.md | MengTo's course promo | MengTo card (not design) |
+| uxpilot-labs.md | UX Pilot Labs (Pixel dither waves entry) | _crisjav card |
+| bluma-design.md | Bluma component library | sucodeee card |
+| Jakubantalik-2123457524070273426.md | Voice-input inspiration (+ mp4, keyframes) | sucodeee card |
+| Lattice_Node-2119622784729096453.md | Pixel-room volume slider inspiration (+ mp4, keyframes) | AidiSummer card |
+| leodev-2112942644196516135.md | Day-4 Freestyle redesign quoted by leodev (+ mp4, keyframes) | leodev card |
+| zeronsh-zeron-readme.md | Zeron README (+ app screenshot) | winglee card |
+| kshv-me.md, clove-kshv-me.md | Author site and the Clove app that shipped the storage bar | kshvbgde scanner card |
+| charlespostiaux-com.md | Author portfolio | PostiauxCharles card |
+| ariakit-newsletter.md | Ariakit newsletter | diegohaz card (promo) |
+| pixelorb-book-a-call.md | Studio booking page (Cal.com embed) | designbyaron card (promo) |
+| tryjuice-ai.md, tryjuice-manifesto.md, tryjuice-slop-off.md, uizze-com.md | Reference pages from skipped posts / drafts | sources.md (not examples) |
+| never-sources/ | Verbatim Never-list sources with licences (see ATTRIBUTION.md) | SKILL.md section 4 |
+
+Re-create with `tools/snapshot_page.py <slug>=<url>`.

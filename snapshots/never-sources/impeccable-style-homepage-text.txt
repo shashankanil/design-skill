@@ -1,0 +1,846 @@
+Impeccable: the bar for what you ship with AI agents
+Skip to content
+Impeccable
+Home
+Designing
+Gallery
+Docs
+Slop
+Live
+122k
+The missing design
+v
+ocabular
+y
+for agents.
+Impeccable is the bar for what you ship when you build with AI agents. It holds that bar from the first idea to the merged pull request, and gets better every time around.
+Install Impeccable
+How it works
+Codex CLI · Claude Code · GitHub Copilot · Cursor · Gemini CLI · Grok Build · Antigravity · OpenCode · Pi · Hermes Agent · Devin · Replit Agent
+Side-tab border
+Launch / 14
+On track
+Release planning
+AI kicker
+Ship the
+launch plan
+by Friday.
+Italic serif
+Owners, dependencies, and decisions in one view.
+8 of 11 decisions closed
+Review plan →
+AI beige
+Launch / 14
+On track
+Ship the launch plan by Friday.
+Owners, dependencies, and decisions in one view.
+8 of 11 decisions closed
+Review plan →
+Analytics overview
+Live
+Status-chip soup
+Revenue
+$84.2k
++12%
+Orders
+1,248
++8%
+Visitors
+18.4k
++21%
+Conversion
+3.8%
++4%
+Everything equal
+Weekly performance
+Cards in cards
+Revenue
+Last 30 days
+$84,218
++12.4% vs June
+Orders
+1,248
+Conversion
+3.8%
+Get started
+All fields required
+Unlock your potential today
+Vague headline
+Acme Labs
+Product lead
+Activation
+This quarter
+Too many fields
+Continue
+Generic CTA
+New project
+Step 1 of 3
+What should this project improve?
+Choose one focus. You can add more context next.
+Activation
+Retention
+Conversion
+Use this focus →
+/polish
+/distill
+/clarify
+It fucking works beautifully. It's so cool.
+D
+Ben Davis
+@davis7
+Impeccable > Claude design
+Mertcan Yüzer
+@MertcanDYuzer
+Uninstall whatever frontend skill you're using. Replace it with Impeccable.
+Adrien Ninet
+@adrien_ninet
+This is a GAMECHANGER for designing with AI. I couldn't go back to the old way after using it and it's free.
+Dwayne
+@CtrlAltDwayne
+Impeccable is the most slept on tool for incorporating design thinking into coding workflows.
+Anish Acharya
+@illscience
+When anyone asks me about design for frontend I always recommend @impeccable_ai plugin. I'm very picky with design and it's become part of my everyday stack.
+Cathryn Lavery
+@cathrynlavery
+This is probably what Figma Make should be.
+Ian Andrews
+@IanAndrewsDC
+Impeccable is hands down the best UI design skill out there. I use it daily and recommend it to others as well. Great work! 💪
+Carl Rannaberg
+@carlrannaberg
+It has taken my ability to ship complex and beautiful designs to another level.
+BowTiedGroundHog
+@BowTiedGroundHo
+Impeccable is the best skill I've used this year. Can't believe it's free.
+Ivan Leo
+@ivanleomk
+Impeccable is so so good. I love it.
+Watson Cyrus Anikwai
+@wanikwai
+I will fight anyone who say anything bad against impeccable, just let me know who they are.
+Faizan Khan
+@faizan10114
+I've tried and used many UI design tools that enhance AI aesthetics, and this one is the best and most stunning I've ever used.
+Hickerzed
+@Hicker_Moledao
+Jorks ur shit crazy style
+Tony Ge
+@largePrawn
+@impeccable_ai is really good and is the first time I really felt a 10x productivity boost with AI. And I make an effort to try as many tools as possible.
+Thomas Karatzas
+@karatzas_thomas
+TIL you are the guy behind Impeccable. I owe like 3 customer conversions to you. Thank you for such an amazing tool.
+Faizan Khan
+@faizan10114
+Shipped a landing page in 2 hours using @conductor_build & @impeccable_ai. From idea to prod faster than most people pick a font ;))
+Mikita
+@MikitaHQ
+THIS. This shit works.
+Servando
+@vandotorres
+This is the best plugin ever created imo.
+Vishveshwar Jatain
+@eclecticV
+Claude skills are mostly BS. These ones are the rare, truly useful ones.
+Nik
+@nik_ska
+How is this free?? 🔥🔥
+Zohaib A.
+@HeyZohaib
+It's crazy that @impeccable_ai is free. It replaces some paid products while being better than them.
+Sankalp Mukim
+@IceCreamChai
+@impeccable_ai has been a huge help at all levels from prototyping to production. It has really upped our game. I can't see anything out-of-the-box like this replacing it.
+Michael Hedgpeth
+@michaelhedgpeth
+Impeccable is the best frontend design skill I've used rn. It clears the alternatives by a mile.
+martta_xu
+@littlemartta
+This is incredible. Developer and Designer workflows are changing so quickly and for the better.
+Paul Kinlan
+@Paul_Kinlan
+Recently used this skill for my personal portfolio and was blown away. Iterated multiple times on Claude code and hardly touched Figma.
+Jashan Gupta
+@JASHANGUPTA15
+This is 🔥. My landing page looked 100% vibe coded. I think it looks very decent now. I had fun in the process.
+Sidney Hori Hawthorne
+@sid_hori
+I'm glad that we never need to touch Figma again. Just run 8 agents using @paper w/ Impeccable's Claude skills.
+billzh
+@billzh
+Impeccable is such a great skill. I use it multiple times a day every day and it makes a huge difference.
+John Ennis
+@johnennis
+Upgraded an internal tool with better UI, UX, branding and reduced AI slop. This established a standard for the project itself.
+Somesh
+@devsome_sh
+It's so good.
+Alejandro Reyes
+@alejandroreyes
+This is the only set of agent skills I ever found use in. Thanks for making this.
+Emre Coklar
+@EmreCoklar
+It fucking works beautifully. It's so cool.
+D
+Ben Davis
+@davis7
+Impeccable > Claude design
+Mertcan Yüzer
+@MertcanDYuzer
+Uninstall whatever frontend skill you're using. Replace it with Impeccable.
+Adrien Ninet
+@adrien_ninet
+This is a GAMECHANGER for designing with AI. I couldn't go back to the old way after using it and it's free.
+Dwayne
+@CtrlAltDwayne
+Impeccable is the most slept on tool for incorporating design thinking into coding workflows.
+Anish Acharya
+@illscience
+When anyone asks me about design for frontend I always recommend @impeccable_ai plugin. I'm very picky with design and it's become part of my everyday stack.
+Cathryn Lavery
+@cathrynlavery
+This is probably what Figma Make should be.
+Ian Andrews
+@IanAndrewsDC
+Impeccable is hands down the best UI design skill out there. I use it daily and recommend it to others as well. Great work! 💪
+Carl Rannaberg
+@carlrannaberg
+It has taken my ability to ship complex and beautiful designs to another level.
+BowTiedGroundHog
+@BowTiedGroundHo
+Impeccable is the best skill I've used this year. Can't believe it's free.
+Ivan Leo
+@ivanleomk
+Impeccable is so so good. I love it.
+Watson Cyrus Anikwai
+@wanikwai
+I will fight anyone who say anything bad against impeccable, just let me know who they are.
+Faizan Khan
+@faizan10114
+I've tried and used many UI design tools that enhance AI aesthetics, and this one is the best and most stunning I've ever used.
+Hickerzed
+@Hicker_Moledao
+Jorks ur shit crazy style
+Tony Ge
+@largePrawn
+@impeccable_ai is really good and is the first time I really felt a 10x productivity boost with AI. And I make an effort to try as many tools as possible.
+Thomas Karatzas
+@karatzas_thomas
+TIL you are the guy behind Impeccable. I owe like 3 customer conversions to you. Thank you for such an amazing tool.
+Faizan Khan
+@faizan10114
+Shipped a landing page in 2 hours using @conductor_build & @impeccable_ai. From idea to prod faster than most people pick a font ;))
+Mikita
+@MikitaHQ
+THIS. This shit works.
+Servando
+@vandotorres
+This is the best plugin ever created imo.
+Vishveshwar Jatain
+@eclecticV
+Claude skills are mostly BS. These ones are the rare, truly useful ones.
+Nik
+@nik_ska
+How is this free?? 🔥🔥
+Zohaib A.
+@HeyZohaib
+It's crazy that @impeccable_ai is free. It replaces some paid products while being better than them.
+Sankalp Mukim
+@IceCreamChai
+@impeccable_ai has been a huge help at all levels from prototyping to production. It has really upped our game. I can't see anything out-of-the-box like this replacing it.
+Michael Hedgpeth
+@michaelhedgpeth
+Impeccable is the best frontend design skill I've used rn. It clears the alternatives by a mile.
+martta_xu
+@littlemartta
+This is incredible. Developer and Designer workflows are changing so quickly and for the better.
+Paul Kinlan
+@Paul_Kinlan
+Recently used this skill for my personal portfolio and was blown away. Iterated multiple times on Claude code and hardly touched Figma.
+Jashan Gupta
+@JASHANGUPTA15
+This is 🔥. My landing page looked 100% vibe coded. I think it looks very decent now. I had fun in the process.
+Sidney Hori Hawthorne
+@sid_hori
+I'm glad that we never need to touch Figma again. Just run 8 agents using @paper w/ Impeccable's Claude skills.
+billzh
+@billzh
+Impeccable is such a great skill. I use it multiple times a day every day and it makes a huge difference.
+John Ennis
+@johnennis
+Upgraded an internal tool with better UI, UX, branding and reduced AI slop. This established a standard for the project itself.
+Somesh
+@devsome_sh
+It's so good.
+Alejandro Reyes
+@alejandroreyes
+This is the only set of agent skills I ever found use in. Thanks for making this.
+Emre Coklar
+@EmreCoklar
+Detects and removes AI slop.
+62 checks ↗
+catch the defaults agents keep reaching for before they become your design.
+Detector on
+Beautifully
+crafted
+for modern teams.
+✦
+Everything in one place
+Plan, create, and collaborate with ease.
+Get started
+→
+Performance insight
+Your conversion rate is up 12% this week.
+Introducing
+The operating system
+for modern teams.
+Everything you need to move faster.
+AI is thinking
+Workspace
+Overview
+Card inside card inside card.
+✦
+Automate
+Move faster.
+⌁
+Integrate
+Work smarter.
+↗
+Scale
+Grow together.
+01
+Discover
+02
+Design
+03
+Deliver
+Start with what you want to change.
+Describe what you want. Impeccable brings the design expertise.
+Try it on this sample interface:
+Make text easier to read
+Simplify a busy page
+Find what feels off
+Compare design variants
+Invite your team
+Invite your team
+Who should have access?
+Invite the team
+Who should have access?
+1 · task + why, one line each
+P3 · heading level skips h2
+Add team members to your workspace to collaborate on projects.
+They get an email with a link. Access starts when they accept.
+Start with the person you work with most
+Enter email address
+Teammate's work email
+[email protected]
+P0 · no label, placeholder only
+Editor
+Can edit
+Bearbeiter:in
+▾
+send invite · 3 variants
+Submit
+Send invite
+Sent
+P1 · contrast 3.9:1
+Δy 2px → 0
+hover · lift 1px · 150ms
+press · 160ms · scale .96
+Send invite
+Send invite
+Send invite
+We couldn't send that invite. Check the address and try again.
+2 · email + role, one action
+SO
+[email protected]
+P2 · initials 2.6:1 on gradient
+rows · 380ms · 70ms apart · ease-out
+spring · ζ 0.5 · 8px overshoot
+rule 2px → 1px
+SO
+Sam Ortega
+[email protected]
+Viewer
+Invited
+MO
+Mara Okafor
+Mara Okafor-Adebayo Oluwaseun
+[email protected]
+Admin
+Active
+JL
+Jonas Lindqvist
+[email protected]
+Editor
+Active
+PN
+Priya Nair
+[email protected]
+Viewer
+Pending
++
+Two seats left. Who do you always end up cc'ing on this?
+No teammates yet
+Invite one and they show up here. Step 1 of 3.
+3/5 seats
+2 more people can join on this plan
+4/5 seats
+Upgrade
+Add seats
+Add seats
+P3 · target 20px
+3 · who has access, plan limit
+1
+Title and button fight for the eye. Only one should win.
+2
+Extra details distract from inviting your team.
+3
+Pending looks the same as Active. The row that needs a nudge never asks for one.
+Hierarchy 4
+Clarity 6
+Craft 5
+5.2
+1 P0 · 1 P1
+1 P2 · 2 P3
+61
+of 100
+!
+Fix the P0 first: a visible label on the email field.
+brief
+Fieldnote
+→
+Teams of 2 to 10. Invite in under 30 seconds. Owner sees seats before paying.
+PRODUCT.md
+written
+## Register
+product
+## Platform
+web
+## Users
+Small teams keeping field notes together. Most invites happen in the first hour.
+## Principles
+Calm by default. One action per screen. Never hide the seat count.
+DESIGN.md
+from what ships
+## Color
+paper, gray-1, gray-3, accent (gradient, flagged), success
+## Type
+Albert Sans · 18/600 title · 13/400 body · 12/400 meta
+## Shape
+radius 8 fields · 3 pills · 12 card (inconsistent)
+Extracted
+<Avatar>
+×3
+<Field>
+×2
+<RolePill>
+×3
+--radius-2
+8px
+--border
+gray-3
+--accent
+1 use
+LCP
+3.4s → 1.1s
+JS
+412 kB → 86 kB
+Avatars
+3 × 380 kB → webp
+de-DE · 1.6× text
+name · 31 chars
+network · failed
+typeset
+›
+/impeccable typeset
+Copy
+refine
+fader
+Make text easier to read, with clearer headings, better sizing, and comfortable line lengths.
+Title and button compete for attention.
+Extra details distract from inviting your team.
+Pending invitations look like active teammates.
+How to use this command →
+Try next
+layout
+polish
+Choose a command below. Drag a slider to compare.
+Scroll sideways to browse commands. Drag a slider to compare.
+create
+impeccable
+shape
+evaluate
+critique
+audit
+refine
+typeset
+layout
+colorize
+animate
+delight
+bolder
+quieter
+overdrive
+simplify
+distill
+clarify
+adapt
+harden
+polish
+optimize
+harden
+onboard
+system
+init
+extract
+document
+live
+generate
+Impeccable in action
+main
+Claudex Cocursor
+Agent thread
+In-app browser
+Working tree
+You
+/impeccable
+polish
+the pricing page. Keep our sharp corners and sober palette. Remove the AI tells.
+Agent
+I’ll polish the page within its existing design system, then run the detector before I hand it back.
+↳
+DESIGN.md loaded
+Existing system preserved
+4 tells found
+AI beige · italic serif · side-tab · pulsing dot
+✓
+Written to source
+0 detector findings
+You
+/impeccable
+live
+Agent
+Starting Live Mode against the running app. I’ll open the page, then wait for element picks and page-level steering.
+Live helper started
+Picker injected into the app
+↳
+localhost:3000 opened
+Production source connected
+●
+Waiting for input
+Pick an element or steer the whole page
+/impeccable
+Choose a command
+polish
+Final quality pass
+↵
+audit
+Production quality
+↵
+typeset
+Typography hierarchy
+↵
+distill
+Strip to the essence
+↵
++
+/impeccable
+polish
+localhost:3000
+localhost:3000
+AURELIA
+Suites
+Dining
+Spa
+Journal
+Book
+Welcome to Our Hotel
+Book the best rooms at the best prices.
+Book Now
+Amalfi Coast
+Where the coast forgets time
+Forty suites above the sea.
+Reserve your stay
+Amalfi Coast
+Where the coast forgets time
+Forty suites above the sea.
+Reserve your stay
+Amalfi Coast
+Where the coast forgets time
+Forty suites above the sea.
+Reserve your stay
+Our Suites
+Suite
+Garden Suite
+Sea view · 48m²
+$420
+/night
+Reserve
+Suite
+Sea Loft
+Terrace · 62m²
+$510
+/night
+Reserve
+Suite
+Cliff Suite
+Sea view · 70m²
+$680
+/night
+Reserve
+Clear
+h1
+adapt
+▾
+×3
+Freeform
+Bolder
+Quieter
+Distill
+Polish
+Typeset
+Colorize
+Layout
+Adapt
+Animate
+Delight
+Overdrive
+Generating variants…
+‹
+1 / 3
+›
+✕
+Accept
+Variant 3 written to source
+Pick
+Insert
+Detect
+DESIGN.md
+Steer
+Give your design a different starting point.
+Explore human-reviewed design directions, each with its own visual rules. Impeccable weighs these against ideas drawn from your product, then builds around the strongest fit.
+01 · Explore directions
+Show more
+02 · See one built
+Built with Impeccable
+Neo Mirai
+One design direction, carried through a complete website.
+Explore the result →
+Open the live build →
+Read the case →
+Why explore this way? Read the research →
+Built around your project.
+Respects your design system.
+Build and refine with your existing colors, components, and rules. New pages feel like part of the same product.
+/impeccable polish : scanning codebase
+›
+Walking src/…
+✓
+src/styles/tokens.css
+14 colors, 6 font sizes, 7 spacing steps
+✓
+tailwind.config.ts
+theme.extend merged
+✓
+src/components/
+34 components
+· Button: primary, secondary, ghost, destructive
+· Card: 3 variants, 8px / 16px radii
+· Input, Select, Dialog, Toast, Table…
+✓
+DESIGN.md
+brand rules loaded
+→
+Using your existing design rules.
+Tell it what matters to your users.
+Explain your users and their goals once. Impeccable saves that context in
+PRODUCT.md
+and reads it before design work.
+PRODUCT.md
+Markdown
+## Users
+People responding to service outages, often on a phone.
+## Product Purpose
+Help teams find what caused an outage.
+## Accessibility & Inclusion
+Keep alerts readable on small screens.
+Read by
+polish
+audit
+layout
+Keep your design decisions.
+/impeccable document
+records your visual system in
+DESIGN.md
+, ready for the next feature or the next agent.
+Example DESIGN.md
+Google Stitch spec
+Primary
+oklch(78% .12 82)
+Body
+Regular 400
+Aa
+Avenir Next
+Components
+34
+Primary
+Ghost
+Email address
+About DESIGN.md →
+Design for the job at hand.
+Help people decide on a landing page, or get things done in a dashboard. Impeccable designs for the task.
+Persuade
+Operate
+Read
+Experience
+Catch slop as your agent works.
+The design hook checks UI edits and sends findings back to your agent. It runs in code, without an AI model or API key.
+Agent edits the page
+Hero.tsx
+Detector reports issues
+AI beige
+Clipped label
+Agent fixes them
+Hero.tsx
+Second pass
+No issues detected
+0 findings
+Set up hooks for your web project →
+Install Impeccable
+Install the skill, switch on automatic design checks, and make something you’re proud of.
+1
+Install Impeccable
+Install via
+Your agent
+CLI
+Codex
+Claude plugin
+skills.sh
+Paste this into Claude Code, Codex or Cursor, opened in your project folder, or in an empty one.
+Set up Impeccable for me by running this and following the steps it prints: curl -fsSL https://impeccable.style/prompts/agent-setup.md
+Copy
+Run in your project folder, then follow the prompts.
+$
+npx
+impeccable
+install
+Copy
+In ChatGPT or Codex, open the
+Plugins
+tab and search for
+Impeccable
+.
+Open its details and select the
++
+button to install. Then start a new chat in your project and continue to step 2.
+In the Claude Code chat, add the marketplace:
+›
+/plugin
+marketplace add
+pbakaus/impeccable
+Copy
+Then open
+/plugin
+, choose
+Discover
+, and install
+Impeccable
+.
+Run in your terminal:
+$
+npx skills add
+pbakaus/impeccable
+Copy
+Installs the shared skill. Use the CLI for integrations tailored to your coding tool.
+Tool support & updates
+The CLI adapts Impeccable to your coding tool. Choose an install for this project or all your projects.
+GitHub Copilot app:
+Impeccable is built in. Enable it in
+Settings → Experimental
+.
+Update later with
+npx impeccable update
+Copy
+Manage Impeccable from the
+Plugins
+tab in ChatGPT or Codex.
+Update through the
+/plugin
+menu in Claude Code.
+Update Impeccable with
+npx skills update impeccable
+Copy
+Next: set up your project
+→
+2
+Initialize & enable hooks
+Give your agent context about your product and design direction, then enable hooks to catch design issues as it works.
+Your coding tool must also allow hooks
+After running the commands below, complete your tool’s hook approval or workspace trust steps so checks can run.
+Using Codex?
+Open
+Settings → Hooks
+in the app, or
+/hooks
+in the CLI. Review and trust Impeccable’s
+PostToolUse
+and
+Stop
+hooks. They won’t run until you do.
+Check the approval steps for your tool
+→
+Using
+Other tools
+Codex
+Initialize your project
+Reload your coding tool. In the agent chat, run:
+›
+/impeccable init
+Copy
+Turn on automatic checks
+›
+/impeccable hooks on
+Copy
+Already enabled? Your agent will confirm the current setup.
+Next: stay in the loop
+→
+3
+Stay in the loop
+Impeccable keeps evolving. Get the latest announcements, updates, and tips for better design with your agent.
+Design better with every update.
+Design lessons, walkthroughs, and tips and tricks in your inbox.
+Subscribe on Substack
+Catch what’s new.
+New releases, quick tips, and work worth sharing.
+Follow on X
+Help Impeccable grow.
+Star the repo to support the project and keep it close.
+Star on GitHub
+Start designing
+→
+Chrome extension
+Find design issues on a page in Chrome. Open the Impeccable panel in DevTools to see what needs attention.
+Get the Chrome extension →
+Automated checks
+Check UI changes in your pull requests. The CLI returns findings and exit codes your build can act on.
+Set up automated checks →
+Getting started
+·
+Designing with Impeccable
+·
+Command reference
+·
+Changelog
+·
+FAQ
+Impeccable
+Gallery
+Changelog
+FAQ
+Privacy
+Trust Center
+GitHub
+Created by
+Paul Bakaus
