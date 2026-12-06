@@ -1,3 +1,5 @@
+> Draft material only. It predates the strict audit; parts cite cut posts (Rjey, Wilf, Prajwal) and are not rules.
+
 <!-- DRAFT: earlier ui-design-craft draft, NOT final, NOT reviewed. Superseded by the hybrid plan in HANDOFF.md (name will be design-taste). Rules here are single-source claims; many cite linked skills, not the bookmarks' images. -->
 ---
 name: ui-design-craft
