@@ -1,7 +1,7 @@
 # Handoff: design-taste skill (for Neon)
 
 ## Status
-The first full version is built and pushed to private `shashankanil/design-skill` (see README.md for layout). Shashank said he will get the skill rewritten; the repo holds everything for that. Not built: the nightly job.
+The first full version is built and pushed to private `shashankanil/design-skill` (see README.md for layout). Shashank said he will get the skill rewritten; the repo holds everything for that. The update job is live as a Grok Bot routine every two days at 23:00 IST (see README.md).
 
 ## What counts
 Only actual design examples: a UI, motion, visual, layout, or product/hardware design shown in the post and learnable from it. Skip announcements, lists of tools/skills/plugins, design-model news, and opinion without a shown design. Skipped posts are listed in `sources.md` ("Skipped (not an example)"): @skirano Juice-1 (2128907172826288167), both @samuelbushii skill lists (2128508141612519484, 2126343336160055689), and the cat video (2127680176507281703, excluded by Shashank). Borderline posts kept as Watching: @RjeyTech notch, @Wilf_Lin dock, @PrajwalTomar_ scroll, @sucodeee A/B.
@@ -13,7 +13,7 @@ Only actual design examples: a UI, motion, visual, layout, or product/hardware d
 - Hybrid: short `SKILL.md`; each taste rule backed by 2+ example cards; single-example ideas go in Watching; Never (anti-slop) list; pre-ship checklist.
 - Cards in `examples/` (look, what to steal, where it applies, tags, media, snippets marked as reconstructions).
 - `taste-log.md` for A-or-B picks (outranks bookmark rules).
-- Nightly job at 23:00 IST: pull new bookmarks, write cards, open a PR to `main` with rule proposals for Shashank; never merge; quiet when nothing is new; `state.json` holds processed ids.
+- Update job every two days at 23:00 IST (live, Grok Bot routine): pull new bookmarks, write cards, open a PR to `main` with rule proposals for Shashank; never merge; quiet when nothing is new; `state.json` holds processed ids.
 
 ## What is built (6 Dec 2026)
 - 15 cards (11 rule-backing, 4 Watching; see each card's `status`), 23 images + `examples/media/manifest.json`, 6 rules, 4 Watching items, Never list, checklist.
@@ -44,4 +44,4 @@ Only actual design examples: a UI, motion, visual, layout, or product/hardware d
 7. Cap on repo size: images are ≤ 400 KB each; is Git LFS wanted if the library grows?
 
 ## 7. Next
-1. Rewrite SKILL.md/README (Neon). 2. Watch the videos behind each card and correct descriptions. 3. Set up the nightly job and decide where it runs. 4. Promote Watching items when a second example arrives.
+1. Rewrite SKILL.md/README (Neon). 2. Watch the videos behind each card and correct descriptions. 3. Decide whether the update job should also exist as a GitHub Action (it runs as a Grok Bot routine today). 4. Promote Watching items when a second example arrives.

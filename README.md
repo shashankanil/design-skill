@@ -14,8 +14,8 @@ Only actual design examples: a UI, motion, visual, layout, or product/hardware d
 - `sources.md`, `bookmarks.md`: where everything came from; skipped posts with reasons.
 - `HANDOFF.md`: the build brief and status. `drafts/`: raw material from earlier drafts.
 
-## Nightly update (planned, not set up yet)
-At 23:00 IST a job should read bookmarks, take ids not in `state.json`, keep only actual design examples, write cards, and open a PR to `main` with proposed rule changes for Shashank to review. It never merges. If nothing is new it stays quiet. Where it runs is an open question in `HANDOFF.md`.
+## Update job (live)
+Every two days at 23:00 IST a Grok Bot routine (dr eggbot, "design-skill update (every 2 days)") first syncs `main`'s SKILL.md into the Grok skill `design-taste`, then reads bookmarks, takes ids not in `state.json`, keeps only actual design examples, writes cards, and opens a PR to `main` (branch `design-update-<date>`) with proposed rule changes for Shashank to review. It never merges. If nothing is new it stays quiet.
 
 ## Install as an agent skill
 Copy `SKILL.md` as `design-taste/SKILL.md`, with `examples/` beside it so the grep-by-tag step works.

@@ -5,7 +5,7 @@ description: Use when building or reviewing any UI, landing page, app chrome, mo
 
 # design-taste
 
-Rules here come from design examples Shashank bookmarked on X. Every rule is backed by 2+ example cards in `examples/`; each card links its source post.
+Rules here come from design examples Shashank bookmarked on X. Source of truth: private repo `shashankanil/design-skill` (clone at `/workspace/design-skill`); relative paths below (`examples/`, `taste-log.md`, `sources.md`) are in that repo. If the clone is missing, `env -u GH_TOKEN gh repo clone shashankanil/design-skill /workspace/design-skill`. Every rule is backed by 2+ example cards in `examples/`; each card links its source post.
 
 ## What counts
 Only actual design examples: a UI, motion, visual, layout, or product/hardware design that is shown in the post and can be learned from. Announcements, tool/skill/plugin lists, design-model news and opinion without a shown design are not examples (see `sources.md`, "Skipped").
