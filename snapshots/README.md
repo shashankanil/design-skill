@@ -19,6 +19,7 @@ Local copies of every page a bookmarked post or card links to, so an agent never
 | ariakit-newsletter.md | Ariakit newsletter | diegohaz card (promo) |
 | pixelorb-book-a-call.md | Studio booking page (Cal.com embed) | designbyaron card (promo) |
 | tryjuice-ai.md, tryjuice-manifesto.md, tryjuice-slop-off.md, uizze-com.md | Reference pages from skipped posts / drafts | sources.md (not examples) |
+| github-google-gemini-demolab-nano-banana-parallax.md | nano-banana-parallax skill (directory + full SKILL.md, Apache-2.0) | thtbee_ and JackWoth98 cards |
 | never-sources/ | Verbatim Never-list sources with licences (see ATTRIBUTION.md) | SKILL.md section 4 |
 
 Re-create with `tools/snapshot_page.py <slug>=<url>`.
