@@ -14,56 +14,63 @@ Taste rules distilled from real UI, motion, typography, and brand examples curat
 ### Build mode (creating or redesigning UI)
 1. **Route your task**: Pick the matching row in the [Task-to-Rule Routing](#2-task-to-rule-routing) table, or find cards by core tag:
    `grep -l "tags:.*<tag>" examples/*.md`
-   (Core tags: `dither`, `dark`, `light`, `landing-page`, `tool-ui`, `app-shell`, `motion`, `component`, `branding`, `typography`, `texture`, `3d`, `hero`, `destructive-action`, `data-viz`, `waveform`, `line-art`.)
+   (Core tags: `dither`, `dark`, `light`, `landing-page`, `product-ui`, `tool-ui`, `app-shell`, `motion`, `component`, `branding`, `typography`, `texture`, `3d`, `hero`, `destructive-action`, `data-viz`, `waveform`, `line-art`.)
 2. **Check `taste-log.md`**: Read the **Shashank's picks** table first. Any explicit pick there outranks bookmark-derived rules below. (Ignore rows under *Author reference picks* or empty templates.)
 3. **Read matching cards (text first)**: Open the relevant `examples/*.md` cards and read **The look and motion**, **What to steal**, and **Where it applies**. Only open screenshots (`examples/media/*-tweet.png`) or keyframes (`examples/media/keyframes/*.jpg`) when visual proportions, color, or motion detail remain ambiguous—do not burn context opening raw `.mp4` files unless strictly needed.
-4. **Apply rules & guardrails**: Follow R1–R6 (respecting each rule's *When to skip* boundary) and avoid every pattern in [Never](#5-never-ai-slop-patterns). Note that code snippets inside cards are reconstructions unless explicitly marked *"from the author's open skill"*.
+4. **Apply rules & guardrails**: Follow R1–R7 (respecting each rule's *When to skip* boundary) and avoid every pattern in [Never](#5-never-ai-slop-patterns). Note that code snippets inside cards are reconstructions unless explicitly marked *"from the author's open skill"*.
 5. **Verify & cite**: Run the [Pre-ship checklist](#6-pre-ship-checklist) and state which card IDs you borrowed from.
 
 ### Review mode (auditing an existing UI or PR)
 1. **Check violations first**: Scan the UI against [Never](#5-never-ai-slop-patterns) and the [Pre-ship checklist](#6-pre-ship-checklist). Flag concrete failures (layout shift on toggle, competing accents, `ease-in` entrances, invented metrics, missing reduced-motion fallbacks).
-2. **Score against R1–R6**: Identify where the UI loses hierarchy, glanceability, or motion clarity—without forcing R1 texture or R5 custom worlds onto screens where they don't belong.
+2. **Score against R1–R7**: Identify where the UI loses hierarchy, glanceability, or motion clarity—without forcing R1 texture or R5 custom worlds onto screens where they don't belong.
 3. **Prescribe with cards**: For each major fix, cite a specific card ID from the [Card Index](#7-card-index) that demonstrates the target pattern.
 
 ## 2. Task-to-Rule Routing
 
 | What you are building or reviewing | Primary rules | Start with these cards |
 | --- | --- | --- |
-| Landing page / hero section | R5, R6, R3 | `2128258242983940245`, `2125995984400654658`, `2120901935129657517` |
-| Dashboard / tool UI / usage or data summary | R2, R3, R1 | `2120782192385355974`, `2128120147001163989` |
+| Landing page / hero section | R5, R7, R6, R3 | `2128258242983940245`, `2131046813415170149`, `2125995984400654658`, `2120901935129657517` |
+| Product hero or launch film that shows the real UI | R7, R5, R6 | `2131046813415170149`, `2130729364656709791`, `2131033191956000855`, `2130735479788372340` |
+| Dashboard / tool UI / usage or data summary | R2, R3, R1 | `2120782192385355974`, `2128120147001163989`, `2131033191956000855` |
+| Progress / loading / several jobs running | R1, R4, R2 | `2131007582081040889`, `2120782192385355974`, `2128203597745934750` |
 | App shell / sidebar / tabs / native chrome | R4, R1, R3 | `2124186265461707055`, `2105712328272675109` |
 | Confirmation / deploy / destructive action | R4, R2, R3 | `2117502283894362219`, `2128203597745934750` |
 | Interactive control / toggle / voice input | R4, R5, R1 | `2120499148252438985`, `2125331380058091832` |
 | Story-led brand or craft page (scroll chapters) | R5, R6, R3 | `2130355135712743776`, `2130405009238139291`, `2125995984400654658` |
-| Brand visual / launch graphic / background | R1, R5, R6 | `2120901935129657517`, `2123935510276288717` |
+| Brand visual / launch graphic / background | R1, R5, R6 | `2120901935129657517`, `2123935510276288717`, `2131033191956000855` |
 
 ## 3. Taste Rules
 
 ### R1. Texture is the surface
-Use dither, dot-grid, letter-grid, or particle waveforms for backgrounds, progress bars, empty states, and state transitions instead of generic gradients or heavy drop shadows. Keep resting text on flat, readable panels. Always give animated texture an off switch and honor `prefers-reduced-motion` (drop particles and glow first; keep progress fills and hover states).
+Use dither, halftone, dot-grid, letter-grid, or particle waveforms for backgrounds, hero objects, progress fills, empty states, and state transitions instead of generic gradients or heavy drop shadows. Keep resting text on flat, readable panels. Always give animated texture an off switch and honor `prefers-reduced-motion` (drop particles and glow first; keep progress fills and hover states).
 - **When to skip**: Dense forms, data tables, settings pages, or plain utility screens where texture competes with scannability.
-- **Cards**: `2128203597745934750`, `2123935510276288717`, `2105712328272675109`, `2120901935129657517`, `2120782192385355974`, `2125331380058091832`
+- **Cards**: `2128203597745934750`, `2123935510276288717`, `2105712328272675109`, `2120901935129657517`, `2120782192385355974`, `2125331380058091832`, `2131007582081040889`, `2131033191956000855`
 
 ### R2. Glanceable: one number or shape, then a sentence stating the consequence
-Lead with one large value or clear visual, align comparable items, and close with a plain-English sentence or direct action (e.g., *"Caches are using 46.8 GB..."*, *"Night for London (05:00)..."*, *"Your 412 links and 38 collections go with it."*, *"24 of 24 passed"* / *"Rollback 2.4.3, one click"*).
-- **Cards**: `2120782192385355974`, `2128120147001163989`, `2117502283894362219`, `2128203597745934750`
+Lead with one large value or clear visual, align comparable items, and close with a plain-English sentence or direct action (e.g., *"Caches are using 46.8 GB..."*, *"Night for London (05:00)..."*, *"Your 412 links and 38 collections go with it."*, *"24 of 24 passed"* / *"Rollback 2.4.3, one click"*, *"34.3B"* / *"+5.2% this month"*).
+- **Cards**: `2120782192385355974`, `2128120147001163989`, `2117502283894362219`, `2128203597745934750`, `2131033191956000855`, `2131007582081040889`
 
 ### R3. One element is the loudest
 On a neutral field, one hue or one high-contrast control marks the selection or primary action: a single blue outline on the shared slot, orange chips on grey, one orange accent per line drawing, or a single white pill on a dark card. Do not add a competing second accent.
-- **Cards**: `2128120147001163989`, `2120901935129657517`, `2128203597745934750`, `2128258242983940245`
+- **Cards**: `2128120147001163989`, `2120901935129657517`, `2128203597745934750`, `2128258242983940245`, `2131033191956000855`, `2130735479788372340`
 
 ### R4. Motion states a fact about the interaction
-Animate only to show progress, state change, or layout stability: hold-to-delete heat, a switch that changes the scene, a sidebar toggle that leaves tabs completely still (`0 px` shift), a waveform that hands off into text, or a card resolving into its success state. Never animate purely to decorate scroll.
-- **Cards**: `2117502283894362219`, `2120499148252438985`, `2124186265461707055`, `2125331380058091832`, `2128203597745934750`, `2120782192385355974`
+Animate only to show progress, state change, or layout stability: hold-to-delete heat, a switch that changes the scene, a sidebar toggle that leaves tabs completely still (`0 px` shift), a waveform that hands off into text, a card resolving into its success state, or a template disk that slides into the computer and opens the template page. Never animate purely to decorate scroll.
+- **Cards**: `2117502283894362219`, `2120499148252438985`, `2124186265461707055`, `2125331380058091832`, `2128203597745934750`, `2120782192385355974`, `2131007582081040889`, `2131046813415170149`
 
 ### R5. Give the product its own world
 Build visuals from the product's actual subject: its vocabulary as pattern, its landscape as the control, a camera move through its setting, bespoke line art in one consistent language, or a mascot that reacts on hover. No stock heroes.
 - **Balance with R6 & Never**: Keep surrounding chrome quiet, and never use shaders, scroll scenes, or procedural 3D on non-software/tech/gaming sites (cafes, shops, hotels, studios, or general services).
-- **Cards**: `2120901935129657517`, `2120499148252438985`, `2105712328272675109`, `2125995984400654658`, `2128258242983940245`, `2130405009238139291`, `2130355135712743776`
+- **Cards**: `2120901935129657517`, `2120499148252438985`, `2105712328272675109`, `2125995984400654658`, `2128258242983940245`, `2130405009238139291`, `2130355135712743776`, `2131046813415170149`, `2130735479788372340`, `2131033191956000855`
 
 ### R6. Big, confident type on a quiet field
 Use one headline in a single typeface, few competing elements, generous negative space, and small pills for secondary controls.
-- **Cards**: `2120901935129657517`, `2125995984400654658`, `2128258242983940245`, `2130355135712743776`
+- **Cards**: `2120901935129657517`, `2125995984400654658`, `2128258242983940245`, `2130355135712743776`, `2131046813415170149`, `2131033191956000855`
+
+### R7. Put the real UI inside the art
+Show the actual product UI, crisp and readable, set into the hero art or scene: a device floating in a world made from what the product makes, a dashboard sitting behind foreground hills, UI cards on the brand texture, phone mockups that are the live front-end rather than PNGs. The art carries the mood; the UI carries the proof. Art may overlap the UI's edge for depth, never its content.
+- **When to skip**: Brand or craft pages with no software UI. The art still follows R5: stock statues and generic landscapes are not the product's world.
+- **Cards**: `2131046813415170149`, `2130729364656709791`, `2131033191956000855`, `2130735479788372340`
 
 ## 4. Watching (single example; promote when a second card agrees)
 
@@ -73,6 +80,9 @@ Use one headline in a single typeface, few competing elements, generous negative
 - Time-of-day control that re-lights a 3D scene while UI chrome stays fixed (`2125995984400654658`).
 - Scroll story in 2–3 cut-out image planes: a title-card cover with no chrome, then one chapter per step or product, chrome reduced to a corner wordmark and 1–2 pills (`2130355135712743776`, `2130405009238139291`). Both come from the same open skill (`snapshots/github-google-gemini-demolab-nano-banana-parallax.md`), so they count as one source, and both are non-tech brand sites, which the Never item *Misplaced shaders / 3D* forbids. Promote only after an independent card agrees and Shashank decides whether illustrated image-plane parallax is exempt from that item.
 - One craft material as the rendering style for every illustration, pattern and the wordmark (cross-stitch, `2130405009238139291`).
+- Write the landing as a story arc first (what it is → why different → why safe → start), then allow at most two "wow" moments and keep everything else calm (`2131046813415170149`).
+- Countable texture: every dot or dash is a stated unit ("each dash is 10M proofs", "each dot is a node"), explained in one footnote (`2131033191956000855`).
+- One texture material per concurrent job, so parallel progress bars differ by pattern, not only hue (`2131007582081040889`).
 - Slow-motion (0.1x) annotated breakdown with a measurable label (`0 px`) as the motion acceptance test (`2124186265461707055`).
 
 ## 5. Never (AI-slop patterns)
@@ -120,3 +130,8 @@ Verified against verbatim sources in `snapshots/never-sources/` (see `snapshots/
 | `2128258242983940245` | Instabox landing-page redesign (line art) | `dark`, `landing-page`, `hero`, `line-art` | `examples/2026-12-03-leodev-2128258242983940245.md` | https://x.com/leodev/status/2128258242983940245 |
 | `2130355135712743776` | Kazemori layered illustrated scroll story (washi and kites) | `light`, `landing-page`, `hero`, `motion`, `typography` | `examples/2026-12-08-JackWoth98-2130355135712743776.md` | https://x.com/JackWoth98/status/2130355135712743776 |
 | `2130405009238139291` | Veil & Bloom cross-stitch fragrance scroll story | `dark`, `light`, `landing-page`, `hero`, `texture`, `branding`, `motion` | `examples/2026-12-09-thtbee_-2130405009238139291.md` | https://x.com/thtbee_/status/2130405009238139291 |
+| `2130729364656709791` | Art-directed SaaS heroes: classical art and landscapes behind real UI | `light`, `dark`, `landing-page`, `hero`, `product-ui`, `typography` | `examples/2026-12-09-uisabor-2130729364656709791.md` | https://x.com/uisabor/status/2130729364656709791 |
+| `2130735479788372340` | Clonk launch teaser: product UI floating in the world it makes | `dark`, `hero`, `motion`, `3d`, `product-ui` | `examples/2026-12-10-0xPaulius-2130735479788372340.md` | https://x.com/0xPaulius/status/2130735479788372340 |
+| `2131007582081040889` | Texture progress cards: one material per task | `dark`, `component`, `texture`, `motion`, `data-viz` | `examples/2026-12-10-abu_uiuxdesign-2131007582081040889.md` | https://x.com/abu_uiuxdesign/status/2131007582081040889 |
+| `2131033191956000855` | Fermah halftone glass ribbon brand motion and UI cards | `dark`, `light`, `branding`, `dither`, `texture`, `data-viz`, `tool-ui`, `motion`, `3d`, `product-ui` | `examples/2026-12-10-AdelineAstraOS-2131033191956000855.md` | https://x.com/AdelineAstraOS/status/2131033191956000855 |
+| `2131046813415170149` | tuyo landing: floppy-disk templates, mascots, code-built mockups | `light`, `landing-page`, `hero`, `motion`, `branding`, `product-ui` | `examples/2026-12-10-owisixseven-2131046813415170149.md` | https://x.com/owisixseven/status/2131046813415170149 |

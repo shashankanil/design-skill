@@ -20,6 +20,9 @@ Local copies of every page a bookmarked post or card links to, so an agent never
 | pixelorb-book-a-call.md | Studio booking page (Cal.com embed) | designbyaron card (promo) |
 | tryjuice-ai.md, tryjuice-manifesto.md, tryjuice-slop-off.md, uizze-com.md | Reference pages from skipped posts / drafts | sources.md (not examples) |
 | github-google-gemini-demolab-nano-banana-parallax.md | nano-banana-parallax skill (directory + full SKILL.md, Apache-2.0) | thtbee_ and JackWoth98 cards |
+| tuyo-com.md | tuyo landing, live result linked in the thread (+ hero screenshot) | owisixseven card |
+| clonk-ai.md | Clonk product page linked in the author's reply (hero caught mid intro animation) | 0xPaulius card |
+| AdelineAstraOS-2130636611977126272.md | Author's process post + full X article text (API data; + cover image) | AdelineAstraOS card |
 | never-sources/ | Verbatim Never-list sources with licences (see ATTRIBUTION.md) | SKILL.md section 4 |
 
 Re-create with `tools/snapshot_page.py <slug>=<url>`.

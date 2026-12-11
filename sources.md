@@ -1,11 +1,16 @@
 # Sources
 
-Bookmarks pulled from Shashank's X account on 6 Dec 2026 (IST). 74 bookmarks; 18 first judged design-related; 12 are actual design examples and have cards (3 more were cut on strict re-audit, see Skipped). Update 9 Dec 2026 (IST): 77 bookmarks, 3 new; 2 became cards, 1 skipped. "New" = added after the 21 Nov 2026 scan. Dates are IST.
+Bookmarks pulled from Shashank's X account on 6 Dec 2026 (IST). 74 bookmarks; 18 first judged design-related; 12 are actual design examples and have cards (3 more were cut on strict re-audit, see Skipped). Update 9 Dec 2026 (IST): 77 bookmarks, 3 new; 2 became cards, 1 skipped. Update 11 Dec 2026 (IST): 85 bookmarks, 8 new; 5 became cards, 3 skipped. "New" = added after the 21 Nov 2026 scan. Dates are IST.
 
-## Examples used (14)
+## Examples used (19)
 
 | | Author | Date (IST) | Role | One-line takeaway | Post | Card |
 | --- | --- | --- | --- | --- | --- | --- |
+| New (11 Dec) | @owisixseven | 2026-12-10 20:52 | Rule-backing | Write the story arc first, allow two "wow" objects (mascots, floppy-disk templates), keep the rest calm; mockups are the live front-end. | https://x.com/owisixseven/status/2131046813415170149 | examples/2026-12-10-owisixseven-2131046813415170149.md |
+| New (11 Dec) | @AdelineAstraOS | 2026-12-10 19:58 | Rule-backing | Draw the hero object in the brand texture (halftone glass on navy) and make the texture countable; real UI cards sit on the art. | https://x.com/AdelineAstraOS/status/2131033191956000855 | examples/2026-12-10-AdelineAstraOS-2131033191956000855.md |
+| New (11 Dec) | @abu_uiuxdesign | 2026-12-10 18:16 | Rule-backing | The progress fill is the texture: one material per job, a big right-aligned %, and a "Complete" state. | https://x.com/abu_uiuxdesign/status/2131007582081040889 | examples/2026-12-10-abu_uiuxdesign-2131007582081040889.md |
+| New (11 Dec) | @0xPaulius | 2026-12-10 00:15 | Rule-backing | Float the real product UI in a gold-rimmed device inside a world built from the product's own output. | https://x.com/0xPaulius/status/2130735479788372340 | examples/2026-12-10-0xPaulius-2130735479788372340.md |
+| New (11 Dec) | @uisabor | 2026-12-09 23:50 | Rule-backing | One art image for mood, a crisp product UI set into it (hills overlapping the window); steal the layering, not the statues. | https://x.com/uisabor/status/2130729364656709791 | examples/2026-12-09-uisabor-2130729364656709791.md |
 | New (9 Dec) | @thtbee_ | 2026-12-09 02:21 | Rule-backing | Make the craft the rendering style: every flower, pattern and the footer wordmark are cross-stitch; one chapter template per fragrance. | https://x.com/thtbee_/status/2130405009238139291 | examples/2026-12-09-thtbee_-2130405009238139291.md |
 | New (9 Dec) | @JackWoth98 | 2026-12-08 23:03 | Rule-backing | Title-card cover with no chrome, then one chapter per craft step in 2–3 parallax image planes. | https://x.com/JackWoth98/status/2130355135712743776 | examples/2026-12-08-JackWoth98-2130355135712743776.md |
 | New | @leodev | 2026-12-03 04:11 | Rule-backing | Line-art isometric drawings with one orange accent replace a glossy 3D hero; the copyable install pill stays the call to action. | https://x.com/leodev/status/2128258242983940245 | examples/2026-12-03-leodev-2128258242983940245.md |
@@ -27,6 +32,9 @@ Rule: only actual design examples count (a UI, motion, visual, layout or product
 
 | Author | Date (IST) | Post | Reason |
 | --- | --- | --- | --- |
+| @leodev | 2026-12-11 22:09 | https://x.com/leodev/status/2131428550666494172 | Judged 11 Dec 2026: "let your agents dream every night" is an agent workflow idea; the image is a prompt in a terminal, not a design to copy. |
+| @tomkrcha | 2026-12-10 04:30 | https://x.com/tomkrcha/status/2130799830436020512 | Judged 11 Dec 2026: "Gemini 4 Neon rips for design" is model hype; the screens are model demo outputs and the value is the model. |
+| @0xPaulius | 2026-12-08 00:42 | https://x.com/0xPaulius/status/2130017613476483248 | Judged 11 Dec 2026: a long Blender-headless video prompt, i.e. a prompt/tutorial; the UI screenshot is reference input, not the point. |
 | @buyhighx | 2026-12-08 18:28 | https://x.com/buyhighx/status/2130286004766409092 | Judged 9 Dec 2026: an F1 reply ("Max v Kimi next year"), no media; not design. |
 | @skirano | 2026-12-04 23:09 | https://x.com/skirano/status/2128907172826288167 | Announcement of a design model (Juice-1); no design to learn from beyond the product pitch. |
 | @samuelbushii | 2026-12-03 20:44 | https://x.com/samuelbushii/status/2128508141612519484 | List of five anti-slop tools/skills; the shown dashboard is not the point of the post. |
@@ -39,4 +47,4 @@ Rule: only actual design examples count (a UI, motion, visual, layout or product
 Not design bookmarks (the other 52 of 74) are not listed.
 
 ## Linked resources
-All saved locally; see `snapshots/README.md`. The Never-list sources are saved verbatim, with licences, in `snapshots/never-sources/` (anthropics/skills frontend-design SKILL.md, emilkowalski/skills, impeccable.style, Nutlope/hallmark, Leonxlnx/taste-skill). The nano-banana-parallax skill (both 9 Dec cards): `snapshots/github-google-gemini-demolab-nano-banana-parallax.md`. Reference pages from skipped posts: `snapshots/tryjuice-*.md`, `snapshots/uizze-com.md`.
+All saved locally; see `snapshots/README.md`. The Never-list sources are saved verbatim, with licences, in `snapshots/never-sources/` (anthropics/skills frontend-design SKILL.md, emilkowalski/skills, impeccable.style, Nutlope/hallmark, Leonxlnx/taste-skill). The nano-banana-parallax skill (both 9 Dec cards): `snapshots/github-google-gemini-demolab-nano-banana-parallax.md`. 11 Dec cards: `snapshots/tuyo-com.md` (owisixseven), `snapshots/clonk-ai.md` (0xPaulius), `snapshots/AdelineAstraOS-2130636611977126272.md` (AdelineAstraOS process article). Reference pages from skipped posts: `snapshots/tryjuice-*.md`, `snapshots/uizze-com.md`.
