@@ -200,5 +200,11 @@
     "file": "snapshots/never-sources/nutlope-hallmark-SKILL.md",
     "fetched": "2026-12-06 (IST)",
     "bytes": 18239
+  },
+  {
+    "file": "snapshots/github-google-gemini-demolab-nano-banana-parallax.md",
+    "source_url": "https://github.com/google-gemini/demolab/tree/main/skills/nano-banana-parallax",
+    "fetched": "2026-12-09 (IST)",
+    "bytes": 27484
   }
 ]

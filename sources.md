@@ -1,11 +1,13 @@
 # Sources
 
-Bookmarks pulled from Shashank's X account on 6 Dec 2026 (IST). 74 bookmarks; 18 first judged design-related; 12 are actual design examples and have cards (3 more were cut on strict re-audit, see Skipped). "New" = added after the 21 Nov 2026 scan. Dates are IST.
+Bookmarks pulled from Shashank's X account on 6 Dec 2026 (IST). 74 bookmarks; 18 first judged design-related; 12 are actual design examples and have cards (3 more were cut on strict re-audit, see Skipped). Update 9 Dec 2026 (IST): 77 bookmarks, 3 new; 2 became cards, 1 skipped. "New" = added after the 21 Nov 2026 scan. Dates are IST.
 
-## Examples used (12)
+## Examples used (14)
 
 | | Author | Date (IST) | Role | One-line takeaway | Post | Card |
 | --- | --- | --- | --- | --- | --- | --- |
+| New (9 Dec) | @thtbee_ | 2026-12-09 02:21 | Rule-backing | Make the craft the rendering style: every flower, pattern and the footer wordmark are cross-stitch; one chapter template per fragrance. | https://x.com/thtbee_/status/2130405009238139291 | examples/2026-12-09-thtbee_-2130405009238139291.md |
+| New (9 Dec) | @JackWoth98 | 2026-12-08 23:03 | Rule-backing | Title-card cover with no chrome, then one chapter per craft step in 2–3 parallax image planes. | https://x.com/JackWoth98/status/2130355135712743776 | examples/2026-12-08-JackWoth98-2130355135712743776.md |
 | New | @leodev | 2026-12-03 04:11 | Rule-backing | Line-art isometric drawings with one orange accent replace a glossy 3D hero; the copyable install pill stays the call to action. | https://x.com/leodev/status/2128258242983940245 | examples/2026-12-03-leodev-2128258242983940245.md |
 | New | @_crisjav | 2026-12-03 00:34 | Rule-backing | Dither belongs to a state change, not to resting text: cards are flat before and after the wave. | https://x.com/_crisjav/status/2128203597745934750 | examples/2026-12-03-_crisjav-2128203597745934750.md |
 | New | @PostiauxCharles | 2026-12-02 19:02 | Rule-backing | Align the same instant across rows so the eye answers "when" in one glance. | https://x.com/PostiauxCharles/status/2128120147001163989 | examples/2026-12-02-PostiauxCharles-2128120147001163989.md |
@@ -25,6 +27,7 @@ Rule: only actual design examples count (a UI, motion, visual, layout or product
 
 | Author | Date (IST) | Post | Reason |
 | --- | --- | --- | --- |
+| @buyhighx | 2026-12-08 18:28 | https://x.com/buyhighx/status/2130286004766409092 | Judged 9 Dec 2026: an F1 reply ("Max v Kimi next year"), no media; not design. |
 | @skirano | 2026-12-04 23:09 | https://x.com/skirano/status/2128907172826288167 | Announcement of a design model (Juice-1); no design to learn from beyond the product pitch. |
 | @samuelbushii | 2026-12-03 20:44 | https://x.com/samuelbushii/status/2128508141612519484 | List of five anti-slop tools/skills; the shown dashboard is not the point of the post. |
 | @samuelbushii | 2026-11-27 21:22 | https://x.com/samuelbushii/status/2126343336160055689 | List of five skills; used only as a source for the Never list in SKILL.md. |
@@ -36,4 +39,4 @@ Rule: only actual design examples count (a UI, motion, visual, layout or product
 Not design bookmarks (the other 52 of 74) are not listed.
 
 ## Linked resources
-All saved locally; see `snapshots/README.md`. The Never-list sources are saved verbatim, with licences, in `snapshots/never-sources/` (anthropics/skills frontend-design SKILL.md, emilkowalski/skills, impeccable.style, Nutlope/hallmark, Leonxlnx/taste-skill). Reference pages from skipped posts: `snapshots/tryjuice-*.md`, `snapshots/uizze-com.md`.
+All saved locally; see `snapshots/README.md`. The Never-list sources are saved verbatim, with licences, in `snapshots/never-sources/` (anthropics/skills frontend-design SKILL.md, emilkowalski/skills, impeccable.style, Nutlope/hallmark, Leonxlnx/taste-skill). The nano-banana-parallax skill (both 9 Dec cards): `snapshots/github-google-gemini-demolab-nano-banana-parallax.md`. Reference pages from skipped posts: `snapshots/tryjuice-*.md`, `snapshots/uizze-com.md`.

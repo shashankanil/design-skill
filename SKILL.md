@@ -34,6 +34,7 @@ Taste rules distilled from real UI, motion, typography, and brand examples curat
 | App shell / sidebar / tabs / native chrome | R4, R1, R3 | `2124186265461707055`, `2105712328272675109` |
 | Confirmation / deploy / destructive action | R4, R2, R3 | `2117502283894362219`, `2128203597745934750` |
 | Interactive control / toggle / voice input | R4, R5, R1 | `2120499148252438985`, `2125331380058091832` |
+| Story-led brand or craft page (scroll chapters) | R5, R6, R3 | `2130355135712743776`, `2130405009238139291`, `2125995984400654658` |
 | Brand visual / launch graphic / background | R1, R5, R6 | `2120901935129657517`, `2123935510276288717` |
 
 ## 3. Taste Rules
@@ -58,11 +59,11 @@ Animate only to show progress, state change, or layout stability: hold-to-delete
 ### R5. Give the product its own world
 Build visuals from the product's actual subject: its vocabulary as pattern, its landscape as the control, a camera move through its setting, bespoke line art in one consistent language, or a mascot that reacts on hover. No stock heroes.
 - **Balance with R6 & Never**: Keep surrounding chrome quiet, and never use shaders, scroll scenes, or procedural 3D on non-software/tech/gaming sites (cafes, shops, hotels, studios, or general services).
-- **Cards**: `2120901935129657517`, `2120499148252438985`, `2105712328272675109`, `2125995984400654658`, `2128258242983940245`
+- **Cards**: `2120901935129657517`, `2120499148252438985`, `2105712328272675109`, `2125995984400654658`, `2128258242983940245`, `2130405009238139291`, `2130355135712743776`
 
 ### R6. Big, confident type on a quiet field
 Use one headline in a single typeface, few competing elements, generous negative space, and small pills for secondary controls.
-- **Cards**: `2120901935129657517`, `2125995984400654658`, `2128258242983940245`
+- **Cards**: `2120901935129657517`, `2125995984400654658`, `2128258242983940245`, `2130355135712743776`
 
 ## 4. Watching (single example; promote when a second card agrees)
 
@@ -70,6 +71,8 @@ Use one headline in a single typeface, few competing elements, generous negative
 - Voice waveform that hands its particles directly into the transcribed text (`2125331380058091832`; inspiration in `snapshots/Jakubantalik-2123457524070273426.md`).
 - Isometric line-art illustrations in one consistent language with a single orange accent replacing a 3D hero (`2128258242983940245`).
 - Time-of-day control that re-lights a 3D scene while UI chrome stays fixed (`2125995984400654658`).
+- Scroll story in 2–3 cut-out image planes: a title-card cover with no chrome, then one chapter per step or product, chrome reduced to a corner wordmark and 1–2 pills (`2130355135712743776`, `2130405009238139291`). Both come from the same open skill (`snapshots/github-google-gemini-demolab-nano-banana-parallax.md`), so they count as one source, and both are non-tech brand sites, which the Never item *Misplaced shaders / 3D* forbids. Promote only after an independent card agrees and Shashank decides whether illustrated image-plane parallax is exempt from that item.
+- One craft material as the rendering style for every illustration, pattern and the wordmark (cross-stitch, `2130405009238139291`).
 - Slow-motion (0.1x) annotated breakdown with a measurable label (`0 px`) as the motion acceptance test (`2124186265461707055`).
 
 ## 5. Never (AI-slop patterns)
@@ -115,3 +118,5 @@ Verified against verbatim sources in `snapshots/never-sources/` (see `snapshots/
 | `2128120147001163989` | Timezone meeting planner | `dark`, `tool-ui`, `data-viz` | `examples/2026-12-02-PostiauxCharles-2128120147001163989.md` | https://x.com/PostiauxCharles/status/2128120147001163989 |
 | `2128203597745934750` | Dither wave state transitions on dark cards | `dark`, `dither`, `texture`, `motion` | `examples/2026-12-03-_crisjav-2128203597745934750.md` | https://x.com/_crisjav/status/2128203597745934750 |
 | `2128258242983940245` | Instabox landing-page redesign (line art) | `dark`, `landing-page`, `hero`, `line-art` | `examples/2026-12-03-leodev-2128258242983940245.md` | https://x.com/leodev/status/2128258242983940245 |
+| `2130355135712743776` | Kazemori layered illustrated scroll story (washi and kites) | `light`, `landing-page`, `hero`, `motion`, `typography` | `examples/2026-12-08-JackWoth98-2130355135712743776.md` | https://x.com/JackWoth98/status/2130355135712743776 |
+| `2130405009238139291` | Veil & Bloom cross-stitch fragrance scroll story | `dark`, `light`, `landing-page`, `hero`, `texture`, `branding`, `motion` | `examples/2026-12-09-thtbee_-2130405009238139291.md` | https://x.com/thtbee_/status/2130405009238139291 |
