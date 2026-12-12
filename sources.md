@@ -1,11 +1,13 @@
 # Sources
 
-Bookmarks pulled from Shashank's X account on 6 Dec 2026 (IST). 74 bookmarks; 18 first judged design-related; 12 are actual design examples and have cards (3 more were cut on strict re-audit, see Skipped). Update 9 Dec 2026 (IST): 77 bookmarks, 3 new; 2 became cards, 1 skipped. Update 11 Dec 2026 (IST): 85 bookmarks, 8 new; 5 became cards, 3 skipped. "New" = added after the 21 Nov 2026 scan. Dates are IST.
+Bookmarks pulled from Shashank's X account on 6 Dec 2026 (IST). 74 bookmarks; 18 first judged design-related; 12 are actual design examples and have cards (3 more were cut on strict re-audit, see Skipped). Update 9 Dec 2026 (IST): 77 bookmarks, 3 new; 2 became cards, 1 skipped. Update 11 Dec 2026 (IST): 85 bookmarks, 8 new; 5 became cards, 3 skipped. Update 12 Dec 2026 (IST): 88 bookmarks, 3 new; 2 became cards, 1 skipped. "New" = added after the 21 Nov 2026 scan. Dates are IST.
 
-## Examples used (19)
+## Examples used (21)
 
 | | Author | Date (IST) | Role | One-line takeaway | Post | Card |
 | --- | --- | --- | --- | --- | --- | --- |
+| New (12 Dec) | @uixmat | 2026-12-11 21:32 | Rule-backing | A dial of fine notches in one accent hue, one big number and a plain label in the middle, and a one-line consequence under the card. | https://x.com/uixmat/status/2131419411852493147 | examples/2026-12-11-uixmat-2131419411852493147.md |
+| New (12 Dec) | @madtirth | 2026-12-11 05:35 | Rule-backing | Build a whole brand film from one pixel or tile unit (dot-matrix globe, tile tunnel, orbiting squares) on grainy near-black. | https://x.com/madtirth/status/2131178477298864165 | examples/2026-12-11-madtirth-2131178477298864165.md |
 | New (11 Dec) | @owisixseven | 2026-12-10 20:52 | Rule-backing | Write the story arc first, allow two "wow" objects (mascots, floppy-disk templates), keep the rest calm; mockups are the live front-end. | https://x.com/owisixseven/status/2131046813415170149 | examples/2026-12-10-owisixseven-2131046813415170149.md |
 | New (11 Dec) | @AdelineAstraOS | 2026-12-10 19:58 | Rule-backing | Draw the hero object in the brand texture (halftone glass on navy) and make the texture countable; real UI cards sit on the art. | https://x.com/AdelineAstraOS/status/2131033191956000855 | examples/2026-12-10-AdelineAstraOS-2131033191956000855.md |
 | New (11 Dec) | @abu_uiuxdesign | 2026-12-10 18:16 | Rule-backing | The progress fill is the texture: one material per job, a big right-aligned %, and a "Complete" state. | https://x.com/abu_uiuxdesign/status/2131007582081040889 | examples/2026-12-10-abu_uiuxdesign-2131007582081040889.md |
@@ -32,6 +34,7 @@ Rule: only actual design examples count (a UI, motion, visual, layout or product
 
 | Author | Date (IST) | Post | Reason |
 | --- | --- | --- | --- |
+| @emilkowalski | 2026-12-11 22:52 | https://x.com/emilkowalski/status/2131439559682777407 | Judged 12 Dec 2026 (borderline): promotes his /emil-design-eng skill; the before/after clips (clip-path tab pill, damped drag, origin-aware menu, first-tooltip-only delay) are a demo of the skill, so the value is the tool. Its rules are already in the Never list. Keyframes checked. |
 | @leodev | 2026-12-11 22:09 | https://x.com/leodev/status/2131428550666494172 | Judged 11 Dec 2026: "let your agents dream every night" is an agent workflow idea; the image is a prompt in a terminal, not a design to copy. |
 | @tomkrcha | 2026-12-10 04:30 | https://x.com/tomkrcha/status/2130799830436020512 | Judged 11 Dec 2026: "Gemini 4 Neon rips for design" is model hype; the screens are model demo outputs and the value is the model. |
 | @0xPaulius | 2026-12-08 00:42 | https://x.com/0xPaulius/status/2130017613476483248 | Judged 11 Dec 2026: a long Blender-headless video prompt, i.e. a prompt/tutorial; the UI screenshot is reference input, not the point. |
@@ -47,4 +50,4 @@ Rule: only actual design examples count (a UI, motion, visual, layout or product
 Not design bookmarks (the other 52 of 74) are not listed.
 
 ## Linked resources
-All saved locally; see `snapshots/README.md`. The Never-list sources are saved verbatim, with licences, in `snapshots/never-sources/` (anthropics/skills frontend-design SKILL.md, emilkowalski/skills, impeccable.style, Nutlope/hallmark, Leonxlnx/taste-skill). The nano-banana-parallax skill (both 9 Dec cards): `snapshots/github-google-gemini-demolab-nano-banana-parallax.md`. 11 Dec cards: `snapshots/tuyo-com.md` (owisixseven), `snapshots/clonk-ai.md` (0xPaulius), `snapshots/AdelineAstraOS-2130636611977126272.md` (AdelineAstraOS process article). Reference pages from skipped posts: `snapshots/tryjuice-*.md`, `snapshots/uizze-com.md`.
+All saved locally; see `snapshots/README.md`. The Never-list sources are saved verbatim, with licences, in `snapshots/never-sources/` (anthropics/skills frontend-design SKILL.md, emilkowalski/skills, impeccable.style, Nutlope/hallmark, Leonxlnx/taste-skill). The nano-banana-parallax skill (both 9 Dec cards): `snapshots/github-google-gemini-demolab-nano-banana-parallax.md`. 11 Dec cards: `snapshots/tuyo-com.md` (owisixseven), `snapshots/clonk-ai.md` (0xPaulius), `snapshots/AdelineAstraOS-2130636611977126272.md` (AdelineAstraOS process article). 12 Dec cards: `snapshots/bklit-gauge-chart.md` (uixmat). Reference pages from skipped posts: `snapshots/tryjuice-*.md`, `snapshots/uizze-com.md`.

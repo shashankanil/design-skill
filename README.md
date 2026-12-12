@@ -10,12 +10,12 @@ Many agents cannot open X links (or external web links). Every card therefore st
 
 ## Layout
 - `SKILL.md`: the runtime agent skill (`design-taste`) — Build/Review workflows, task-to-rule routing table, taste rules R1–R7 (each backed by 2+ cards), Watching list, Never list, pre-ship checklist, and Card Index.
-- `examples/<yyyy-mm-dd>-<handle>-<id>.md`: one card per example (19 so far): full post text, thread, quoted post, media, look and motion (written from keyframes), what to steal, where it applies, tags, and snippets (marked as reconstructions unless from the author's open skill).
+- `examples/<yyyy-mm-dd>-<handle>-<id>.md`: one card per example (21 so far): full post text, thread, quoted post, media, look and motion (written from keyframes), what to steal, where it applies, tags, and snippets (marked as reconstructions unless from the author's open skill).
 - `examples/media/`: photos and stills (≤ 400 KB each), `<handle>-<id>-tweet.png` tweet screenshots (≤ 600 KB each), `video/` (H.264 mp4, ≤ 720p, well under 50 MB each), `keyframes/` (3–6 jpg per video), and `manifest.json`.
 - `snapshots/`: local copies of every linked page (text + hero screenshot), linked posts with their videos, and `never-sources/` (verbatim Never-list sources with licenses). `snapshots/README.md` is the index.
 - `tools/`: `tweet_screenshot.py` (tweet PNGs via the X embed) and `snapshot_page.py` (page snapshots).
 - `taste-log.md`: Shashank's A-or-B picks (outrank bookmark-derived rules when they disagree).
-- `state.json`: processed bookmark IDs (all 85 as of the 11 Dec 2026 pull) and last run time (IST).
+- `state.json`: processed bookmark IDs (all 88 as of the 12 Dec 2026 pull) and last run time (IST).
 - `sources.md`, `bookmarks.md`: provenance log and skipped posts with reasons.
 - `HANDOFF.md`: build brief, gotchas, and open questions. `drafts/`: earlier raw drafts.
 
