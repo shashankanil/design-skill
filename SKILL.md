@@ -31,28 +31,28 @@ Taste rules distilled from real UI, motion, typography, and brand examples curat
 | --- | --- | --- |
 | Landing page / hero section | R5, R7, R6, R3 | `2128258242983940245`, `2131046813415170149`, `2125995984400654658`, `2120901935129657517` |
 | Product hero or launch film that shows the real UI | R7, R5, R6 | `2131046813415170149`, `2130729364656709791`, `2131033191956000855`, `2130735479788372340` |
-| Dashboard / tool UI / usage or data summary | R2, R3, R1 | `2120782192385355974`, `2128120147001163989`, `2131033191956000855` |
+| Dashboard / tool UI / usage or data summary | R2, R3, R1 | `2120782192385355974`, `2128120147001163989`, `2131033191956000855`, `2131419411852493147` |
 | Progress / loading / several jobs running | R1, R4, R2 | `2131007582081040889`, `2120782192385355974`, `2128203597745934750` |
 | App shell / sidebar / tabs / native chrome | R4, R1, R3 | `2124186265461707055`, `2105712328272675109` |
 | Confirmation / deploy / destructive action | R4, R2, R3 | `2117502283894362219`, `2128203597745934750` |
 | Interactive control / toggle / voice input | R4, R5, R1 | `2120499148252438985`, `2125331380058091832` |
 | Story-led brand or craft page (scroll chapters) | R5, R6, R3 | `2130355135712743776`, `2130405009238139291`, `2125995984400654658` |
-| Brand visual / launch graphic / background | R1, R5, R6 | `2120901935129657517`, `2123935510276288717`, `2131033191956000855` |
+| Brand visual / launch graphic / background | R1, R5, R6 | `2120901935129657517`, `2123935510276288717`, `2131033191956000855`, `2131178477298864165` |
 
 ## 3. Taste Rules
 
 ### R1. Texture is the surface
 Use dither, halftone, dot-grid, letter-grid, or particle waveforms for backgrounds, hero objects, progress fills, empty states, and state transitions instead of generic gradients or heavy drop shadows. Keep resting text on flat, readable panels. Always give animated texture an off switch and honor `prefers-reduced-motion` (drop particles and glow first; keep progress fills and hover states).
 - **When to skip**: Dense forms, data tables, settings pages, or plain utility screens where texture competes with scannability.
-- **Cards**: `2128203597745934750`, `2123935510276288717`, `2105712328272675109`, `2120901935129657517`, `2120782192385355974`, `2125331380058091832`, `2131007582081040889`, `2131033191956000855`
+- **Cards**: `2128203597745934750`, `2123935510276288717`, `2105712328272675109`, `2120901935129657517`, `2120782192385355974`, `2125331380058091832`, `2131007582081040889`, `2131033191956000855`, `2131178477298864165`
 
 ### R2. Glanceable: one number or shape, then a sentence stating the consequence
 Lead with one large value or clear visual, align comparable items, and close with a plain-English sentence or direct action (e.g., *"Caches are using 46.8 GB..."*, *"Night for London (05:00)..."*, *"Your 412 links and 38 collections go with it."*, *"24 of 24 passed"* / *"Rollback 2.4.3, one click"*, *"34.3B"* / *"+5.2% this month"*).
-- **Cards**: `2120782192385355974`, `2128120147001163989`, `2117502283894362219`, `2128203597745934750`, `2131033191956000855`, `2131007582081040889`
+- **Cards**: `2120782192385355974`, `2128120147001163989`, `2117502283894362219`, `2128203597745934750`, `2131033191956000855`, `2131007582081040889`, `2131419411852493147`
 
 ### R3. One element is the loudest
 On a neutral field, one hue or one high-contrast control marks the selection or primary action: a single blue outline on the shared slot, orange chips on grey, one orange accent per line drawing, or a single white pill on a dark card. Do not add a competing second accent.
-- **Cards**: `2128120147001163989`, `2120901935129657517`, `2128203597745934750`, `2128258242983940245`, `2131033191956000855`, `2130735479788372340`
+- **Cards**: `2128120147001163989`, `2120901935129657517`, `2128203597745934750`, `2128258242983940245`, `2131033191956000855`, `2130735479788372340`, `2131419411852493147`
 
 ### R4. Motion states a fact about the interaction
 Animate only to show progress, state change, or layout stability: hold-to-delete heat, a switch that changes the scene, a sidebar toggle that leaves tabs completely still (`0 px` shift), a waveform that hands off into text, a card resolving into its success state, or a template disk that slides into the computer and opens the template page. Never animate purely to decorate scroll.
@@ -84,6 +84,8 @@ Show the actual product UI, crisp and readable, set into the hero art or scene: 
 - Countable texture: every dot or dash is a stated unit ("each dash is 10M proofs", "each dot is a node"), explained in one footnote (`2131033191956000855`).
 - One texture material per concurrent job, so parallel progress bars differ by pattern, not only hue (`2131007582081040889`).
 - Slow-motion (0.1x) annotated breakdown with a measurable label (`0 px`) as the motion acceptance test (`2124186265461707055`).
+- Notched dial gauge: fine notches in one accent hue over a neutral track, one big number and a short label in the middle; the fill sweeps with no bounce and ruler ticks brighten as it passes; the gallery also offers patterned and dither fills (`2131419411852493147`).
+- One pixel or tile unit as the whole motion vocabulary of a brand film (dot-matrix globe, symbol-tile tunnel, orbiting squares on thin dotted paths): flat pastel units on grainy near-black, with a hard cut to an off-white world. The post names no product, so there is no product world behind it yet (`2131178477298864165`).
 
 ## 5. Never (AI-slop patterns)
 
@@ -135,3 +137,5 @@ Verified against verbatim sources in `snapshots/never-sources/` (see `snapshots/
 | `2131007582081040889` | Texture progress cards: one material per task | `dark`, `component`, `texture`, `motion`, `data-viz` | `examples/2026-12-10-abu_uiuxdesign-2131007582081040889.md` | https://x.com/abu_uiuxdesign/status/2131007582081040889 |
 | `2131033191956000855` | Fermah halftone glass ribbon brand motion and UI cards | `dark`, `light`, `branding`, `dither`, `texture`, `data-viz`, `tool-ui`, `motion`, `3d`, `product-ui` | `examples/2026-12-10-AdelineAstraOS-2131033191956000855.md` | https://x.com/AdelineAstraOS/status/2131033191956000855 |
 | `2131046813415170149` | tuyo landing: floppy-disk templates, mascots, code-built mockups | `light`, `landing-page`, `hero`, `motion`, `branding`, `product-ui` | `examples/2026-12-10-owisixseven-2131046813415170149.md` | https://x.com/owisixseven/status/2131046813415170149 |
+| `2131419411852493147` | Bklit UI notched gauges: one number in a dial | `dark`, `light`, `component`, `data-viz`, `texture`, `dither`, `tool-ui` | `examples/2026-12-11-uixmat-2131419411852493147.md` | https://x.com/uixmat/status/2131419411852493147 |
+| `2131178477298864165` | Dot-and-tile brand motion: globe, tunnel and orbit from one pixel unit | `dark`, `light`, `dither`, `texture`, `motion`, `branding`, `3d` | `examples/2026-12-11-madtirth-2131178477298864165.md` | https://x.com/madtirth/status/2131178477298864165 |
