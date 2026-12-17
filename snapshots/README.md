@@ -23,6 +23,7 @@ Local copies of every page a bookmarked post or card links to, so an agent never
 | tuyo-com.md | tuyo landing, live result linked in the thread (+ hero screenshot) | owisixseven card |
 | clonk-ai.md | Clonk product page linked in the author's reply (hero caught mid intro animation) | 0xPaulius card |
 | AdelineAstraOS-2130636611977126272.md | Author's process post + full X article text (API data; + cover image) | AdelineAstraOS card |
+| bklit-gauge-chart.md | Bklit UI gauge gallery linked by the post (+ hero screenshot and og image in `media/`) | uixmat card |
 | never-sources/ | Verbatim Never-list sources with licences (see ATTRIBUTION.md) | SKILL.md section 4 |
 
 Re-create with `tools/snapshot_page.py <slug>=<url>`.
