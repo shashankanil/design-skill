@@ -1112,5 +1112,35 @@
     "type": "tweet_screenshot",
     "file": "examples/media/uixmat-2131419411852493147-tweet.png",
     "note": "real X embed render"
+  },
+  {
+    "handle": "UXzadriel",
+    "id": "2132864395357442438",
+    "n": 1,
+    "type": "video",
+    "mp4": "https://video.twimg.com/amplify_video/2132864373676822528/vid/avc1/1300x1300/GEHt-io0wuoOadvR.mp4",
+    "file": "examples/media/UXzadriel-2132864395357442438-1.jpg",
+    "video_file": "examples/media/video/UXzadriel-2132864395357442438-1.mp4",
+    "keyframes": [
+      "examples/media/keyframes/UXzadriel-2132864395357442438-1-k1.jpg",
+      "examples/media/keyframes/UXzadriel-2132864395357442438-1-k2.jpg",
+      "examples/media/keyframes/UXzadriel-2132864395357442438-1-k3.jpg",
+      "examples/media/keyframes/UXzadriel-2132864395357442438-1-k4.jpg",
+      "examples/media/keyframes/UXzadriel-2132864395357442438-1-k5.jpg",
+      "examples/media/keyframes/UXzadriel-2132864395357442438-1-k6.jpg"
+    ],
+    "width": 1300,
+    "height": 1300,
+    "video_width": 720,
+    "video_height": 720,
+    "alt_text": null
+  },
+  {
+    "handle": "UXzadriel",
+    "id": "2132864395357442438",
+    "n": "tweet",
+    "type": "tweet_screenshot",
+    "file": "examples/media/UXzadriel-2132864395357442438-tweet.png",
+    "note": "real X embed render"
   }
 ]
