@@ -1142,5 +1142,59 @@
     "type": "tweet_screenshot",
     "file": "examples/media/UXzadriel-2132864395357442438-tweet.png",
     "note": "real X embed render"
+  },
+  {
+    "handle": "OdinLovis",
+    "id": "2131825651758125216",
+    "n": 1,
+    "type": "video",
+    "download_url": "https://pbs.twimg.com/amplify_video_thumb/2131825545273057280/img/Ms3snE8pKnM5cmEe.jpg",
+    "mp4": "https://video.twimg.com/amplify_video/2131825545273057280/vid/avc1/1920x1080/FFGMb35UvlYeUb5M.mp4",
+    "mp4_bitrate": 10368000,
+    "file": "examples/media/OdinLovis-2131825651758125216-1.jpg",
+    "video_file": "examples/media/video/OdinLovis-2131825651758125216-1.mp4",
+    "keyframes": [
+      "examples/media/keyframes/OdinLovis-2131825651758125216-1-k1.jpg",
+      "examples/media/keyframes/OdinLovis-2131825651758125216-1-k2.jpg",
+      "examples/media/keyframes/OdinLovis-2131825651758125216-1-k3.jpg",
+      "examples/media/keyframes/OdinLovis-2131825651758125216-1-k4.jpg",
+      "examples/media/keyframes/OdinLovis-2131825651758125216-1-k5.jpg",
+      "examples/media/keyframes/OdinLovis-2131825651758125216-1-k6.jpg"
+    ],
+    "width": 1920,
+    "height": 1080,
+    "video_width": 1280,
+    "video_height": 720,
+    "alt_text": null
+  },
+  {
+    "handle": "OdinLovis",
+    "id": "2131825651758125216",
+    "thread_post": "2131833287379398799",
+    "n": "t1",
+    "type": "video",
+    "download_url": "https://pbs.twimg.com/amplify_video_thumb/2131833244467494913/img/KPkzpiQay92XoQ3M.jpg",
+    "mp4": "https://video.twimg.com/amplify_video/2131833244467494913/vid/avc1/1920x1080/TXKS1JTBCnm1DhKi.mp4",
+    "mp4_bitrate": 10368000,
+    "file": "examples/media/OdinLovis-2131825651758125216-t1.jpg",
+    "video_file": "examples/media/video/OdinLovis-2131825651758125216-t1.mp4",
+    "keyframes": [
+      "examples/media/keyframes/OdinLovis-2131825651758125216-t1-k1.jpg",
+      "examples/media/keyframes/OdinLovis-2131825651758125216-t1-k2.jpg",
+      "examples/media/keyframes/OdinLovis-2131825651758125216-t1-k3.jpg"
+    ],
+    "width": 1920,
+    "height": 1080,
+    "video_width": 1280,
+    "video_height": 720,
+    "alt_text": null
+  },
+  {
+    "handle": "OdinLovis",
+    "id": "2131825651758125216",
+    "n": "tweet",
+    "type": "tweet_screenshot",
+    "file": "examples/media/OdinLovis-2131825651758125216-tweet.png",
+    "note": "real X embed render"
   }
 ]

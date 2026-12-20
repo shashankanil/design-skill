@@ -24,6 +24,8 @@ Local copies of every page a bookmarked post or card links to, so an agent never
 | clonk-ai.md | Clonk product page linked in the author's reply (hero caught mid intro animation) | 0xPaulius card |
 | AdelineAstraOS-2130636611977126272.md | Author's process post + full X article text (API data; + cover image) | AdelineAstraOS card |
 | bklit-gauge-chart.md | Bklit UI gauge gallery linked by the post (+ hero screenshot and og image in `media/`) | uixmat card |
+| cloud-lab-lovis-vercel-app.md | Cloud Lab live studio, rendered with WebGL 2 (+ 7 screenshots: hero, lighting picker, three inspector stages, 390 px, no-WebGL fallback), inspector stage table, browser checks, studio code notes | OdinLovis card |
+| github-lovisdotio-cloud-lab.md, github-lovisdotio-cloud-lab-source.md | Cloud Lab repo: facts, both READMEs and the engine, example and test source verbatim (MIT, commit `ca81df1`), plus what was checked against the three cited papers and a local run of the engine tests (+ page screenshot and `preview.jpg`) | OdinLovis card |
 | never-sources/ | Verbatim Never-list sources with licences (see ATTRIBUTION.md) | SKILL.md section 4 |
 
 Re-create with `tools/snapshot_page.py <slug>=<url>`.
