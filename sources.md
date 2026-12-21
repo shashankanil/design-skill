@@ -1,11 +1,13 @@
 # Sources
 
-Bookmarks pulled from Shashank's X account on 6 Dec 2026 (IST). 74 bookmarks; 18 first judged design-related; 12 are actual design examples and have cards (3 more were cut on strict re-audit, see Skipped). Update 9 Dec 2026 (IST): 77 bookmarks, 3 new; 2 became cards, 1 skipped. Update 11 Dec 2026 (IST): 85 bookmarks, 8 new; 5 became cards, 3 skipped. Update 12 Dec 2026 (IST): 88 bookmarks, 3 new; 2 became cards, 1 skipped. "New" = added after the 21 Nov 2026 scan. Dates are IST. Update 17 Dec 2026 (IST): 92 bookmarks, 4 new; 1 card, 3 skipped. Manual addition 20 Dec 2026 (IST): 1 card (@OdinLovis Cloud Lab) added at Shashank's request, outside the bookmark pull.
+Bookmarks pulled from Shashank's X account on 6 Dec 2026 (IST). 74 bookmarks; 18 first judged design-related; 12 are actual design examples and have cards (3 more were cut on strict re-audit, see Skipped). Update 9 Dec 2026 (IST): 77 bookmarks, 3 new; 2 became cards, 1 skipped. Update 11 Dec 2026 (IST): 85 bookmarks, 8 new; 5 became cards, 3 skipped. Update 12 Dec 2026 (IST): 88 bookmarks, 3 new; 2 became cards, 1 skipped. "New" = added after the 21 Nov 2026 scan. Dates are IST. Update 17 Dec 2026 (IST): 92 bookmarks, 4 new; 1 card, 3 skipped. Manual addition 20 Dec 2026 (IST): 1 card (@OdinLovis Cloud Lab) added at Shashank's request, outside the bookmark pull. Update 21 Dec 2026 (IST): 95 bookmarks, 3 new; 2 cards, 1 skipped.
 
-## Examples used (23)
+## Examples used (25)
 
 | | Author | Date (IST) | Role | One-line takeaway | Post | Card |
 | --- | --- | --- | --- | --- | --- | --- |
+| New (21 Dec) | @heysatya_ | 2026-12-20 13:30 | Rule-backing | Six white onboarding screens locked to one pinned dark pill CTA and reassurance line, with color concentrated in one tactile mascot/dial/stamp per step. | https://x.com/heysatya_/status/2134559676234969494 | examples/2026-12-20-heysatya_-2134559676234969494.md |
+| New (21 Dec) | @stopslopai | 2026-12-19 16:10 | Rule-backing | Ten neutral product sidebars that earn their width with 1–2 live domain micro-widgets (dot-matrix heatmap, tick-bar target, sparklines, pipeline, waveform player) and one high-contrast CTA. | https://x.com/stopslopai/status/2134237364851740680 | examples/2026-12-19-stopslopai-2134237364851740680.md |
 | New (20 Dec, requested) | @OdinLovis | 2026-12-13 00:26 | Rule-backing | A volumetric cloud renderer that re-lights the same cloud without moving the camera, teaches its pipeline in numbered views drawn from live data, and says which physics it approximates. | https://x.com/OdinLovis/status/2131825651758125216 | examples/2026-12-13-OdinLovis-2131825651758125216.md |
 | New (17 Dec) | @UXzadriel | 2026-12-15 21:14 | Rule-backing | A particle cloud chart where scenario switches move the same dots and a dashed brush box with a live range label filters and zooms. | https://x.com/UXzadriel/status/2132864395357442438 | examples/2026-12-15-UXzadriel-2132864395357442438.md |
 | New (12 Dec) | @uixmat | 2026-12-11 21:32 | Rule-backing | A dial of fine notches in one accent hue, one big number and a plain label in the middle, and a one-line consequence under the card. | https://x.com/uixmat/status/2131419411852493147 | examples/2026-12-11-uixmat-2131419411852493147.md |
@@ -36,6 +38,7 @@ Rule: only actual design examples count (a UI, motion, visual, layout or product
 
 | Author | Date (IST) | Post | Reason |
 | --- | --- | --- | --- |
+| @batukrskl | 2026-12-21 18:33 | https://x.com/batukrskl/status/2134998312172339642 | Judged 21 Dec 2026: announcement and demo of an agent skill (/responsive-strategy); the value is the skill/tool, not a visual design to copy. Keyframes checked. |
 | @makisuo | 2026-12-14 17:52 | https://x.com/makisuo/status/2132451063848689931 | Judged 17 Dec 2026: an Effect/Rune UI adapter rendering 46 app states in 1.3 s; the value is the test harness speed, not the app design. Keyframes checked. |
 | @stopslopai | 2026-12-13 18:06 | https://x.com/stopslopai/status/2132092184308445690 | Judged 17 Dec 2026: a list of 10 UI libraries; a tool list, not a design shown. |
 | @Abmankendrick | 2026-12-13 15:21 | https://x.com/Abmankendrick/status/2132050646333362402 | Judged 17 Dec 2026: a list of design-system resource sites; a link list, not a design shown. |
