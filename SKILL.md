@@ -45,19 +45,19 @@ Taste rules distilled from real UI, motion, typography, and brand examples curat
 ### R1. Texture is the surface
 Use dither, halftone, dot-grid, letter-grid, or particle waveforms for backgrounds, hero objects, progress fills, empty states, and state transitions instead of generic gradients or heavy drop shadows. Keep resting text on flat, readable panels. Always give animated texture an off switch and honor `prefers-reduced-motion` (drop particles and glow first; keep progress fills and hover states).
 - **When to skip**: Dense forms, data tables, settings pages, or plain utility screens where texture competes with scannability.
-- **Cards**: `2128203597745934750`, `2123935510276288717`, `2105712328272675109`, `2120901935129657517`, `2120782192385355974`, `2125331380058091832`, `2131007582081040889`, `2131033191956000855`, `2131178477298864165`, `2132864395357442438`, `2134237364851740680`, `2135028312904814732`
+- **Cards**: `2128203597745934750`, `2123935510276288717`, `2105712328272675109`, `2120901935129657517`, `2120782192385355974`, `2125331380058091832`, `2131007582081040889`, `2131033191956000855`, `2131178477298864165`, `2132864395357442438`, `2134237364851740680`, `2135028312904814732`, `2135661345726947384`, `2136049172000469145`
 
 ### R2. Glanceable: one number or shape, then a sentence stating the consequence
 Lead with one large value or clear visual, align comparable items, and close with a plain-English sentence or direct action (e.g., *"Caches are using 46.8 GB..."*, *"Night for London (05:00)..."*, *"Your 412 links and 38 collections go with it."*, *"24 of 24 passed"* / *"Rollback 2.4.3, one click"*, *"34.3B"* / *"+5.2% this month"*).
-- **Cards**: `2120782192385355974`, `2128120147001163989`, `2117502283894362219`, `2128203597745934750`, `2131033191956000855`, `2131007582081040889`, `2131419411852493147`, `2134237364851740680`, `2135028312904814732`
+- **Cards**: `2120782192385355974`, `2128120147001163989`, `2117502283894362219`, `2128203597745934750`, `2131033191956000855`, `2131007582081040889`, `2131419411852493147`, `2134237364851740680`, `2135028312904814732`, `2135661345726947384`, `2136049172000469145`
 
 ### R3. One element is the loudest
 On a neutral field, one hue or one high-contrast control marks the selection or primary action: a single blue outline on the shared slot, orange chips on grey, one orange accent per line drawing, a single white pill on a dark card. Do not add a competing second accent.
-- **Cards**: `2128120147001163989`, `2120901935129657517`, `2128203597745934750`, `2128258242983940245`, `2131033191956000855`, `2130735479788372340`, `2131419411852493147`, `2132864395357442438`, `2131825651758125216`, `2134237364851740680`, `2134559676234969494`, `2135028312904814732`
+- **Cards**: `2128120147001163989`, `2120901935129657517`, `2128203597745934750`, `2128258242983940245`, `2131033191956000855`, `2130735479788372340`, `2131419411852493147`, `2132864395357442438`, `2131825651758125216`, `2134237364851740680`, `2134559676234969494`, `2135028312904814732`, `2135661345726947384`, `2136049172000469145`
 
 ### R4. Motion states a fact about the interaction
 Animate only to show progress, state change, or layout stability: hold-to-delete heat, a switch that changes the scene, a sidebar toggle that leaves tabs completely still (`0 px` shift), a waveform that hands off into text, a card resolving into its success state, a template disk that slides into the computer and opens the template page, or seed shapes that assemble into a cloud as a slider moves and settle on their true positions. Never animate purely to decorate scroll.
-- **Cards**: `2117502283894362219`, `2120499148252438985`, `2124186265461707055`, `2125331380058091832`, `2128203597745934750`, `2120782192385355974`, `2131007582081040889`, `2131046813415170149`, `2132864395357442438`, `2131825651758125216`, `2135028312904814732`, `2135347831326302366`
+- **Cards**: `2117502283894362219`, `2120499148252438985`, `2124186265461707055`, `2125331380058091832`, `2128203597745934750`, `2120782192385355974`, `2131007582081040889`, `2131046813415170149`, `2132864395357442438`, `2131825651758125216`, `2135028312904814732`, `2135347831326302366`, `2135661345726947384`, `2136049172000469145`
 
 ### R5. Give the product its own world
 Build visuals from the product's actual subject: its vocabulary as pattern, its landscape as the control, a camera move through its setting, bespoke line art in one consistent language, or a mascot that reacts on hover. No stock heroes.
@@ -100,6 +100,9 @@ When a control changes a condition (the light, the time of day, the scenario), k
 - Single-CTA mobile onboarding rhythm: keep every step on the same white canvas with one pinned dark pill CTA and one muted reassurance line beneath it (*"Change these anytime"*), reserving color for a single tactile centerpiece per screen (`2134559676234969494`).
 - 2D-to-3D POV preview with a floating 2D HUD: tilt a 2D seat or floor-plan selector smoothly into eye-level 3D view while keeping a translucent 2D mini-map at the bottom so users can switch positions without leaving preview (`2135028312904814732`).
 - Persistent 3D hero artifact across states: carry one physicalized object (a sticker-covered suitcase) continuously across loading, home hero, bottom-sheet picker, and reward slap-on so the product feels like one continuous space (`2135347831326302366`).
+
+- Collapsed-to-expanded agent swimlane card: a compact summary row (title, progress pill, runtime, overlapping 3×3 pixel-glyph agent avatars) expanding into a scrolling Gantt timeline with a live playhead, orthogonal handoff connectors, and a 2×2 metadata footer (`2135661345726947384`).
+- Borderless TUI telemetry with dot-matrix waveforms and ASCII train progress bars: one plain-English thermal verdict (`"getting warm"` → `"fine"`), monochrome chrome with color reserved for pressure peaks, and ASCII locomotive tracks that explicitly label `"slowed"` or `"waiting"` jobs (`2136049172000469145`).
 
 ## 5. Never (AI-slop patterns)
 
@@ -159,3 +162,5 @@ Verified against verbatim sources in `snapshots/never-sources/` (see `snapshots/
 | `2134559676234969494` | Milo AI companion mobile onboarding: 6 white screens, tactile mascots | `light`, `product-ui`, `motion`, `component`, `typography`, `branding` | `examples/2026-12-20-heysatya_-2134559676234969494.md` | https://x.com/heysatya_/status/2134559676234969494 |
 | `2135028312904814732` | Four dark-mode interactions: caffeine dot-matrix chart, 3D cinema seat POV, lift-to-pay, permissions graph | `dark`, `product-ui`, `tool-ui`, `data-viz`, `dither`, `motion`, `component`, `3d` | `examples/2026-12-21-PostiauxCharles-2135028312904814732.md` | https://x.com/PostiauxCharles/status/2135028312904814732 |
 | `2135347831326302366` | Travel app interactions: persistent 3D sticker suitcase across sheet, loading, and reward | `light`, `product-ui`, `motion`, `3d`, `component`, `typography`, `branding` | `examples/2026-12-22-PostiauxCharles-2135347831326302366.md` | https://x.com/PostiauxCharles/status/2135347831326302366 |
+| `2135661345726947384` | Agent swimlane card (collapsed summary to Gantt handoff timeline) | `dark`, `light`, `component`, `tool-ui`, `motion`, `data-viz` | `examples/2026-12-23-flohoeller-2135661345726947384.md` | https://x.com/flohoeller/status/2135661345726947384 |
+| `2136049172000469145` | Ahenobarbus TUI: dot-matrix CPU/heat telemetry and ASCII train job bars | `dark`, `tool-ui`, `data-viz`, `dither`, `motion`, `typography` | `examples/2026-12-24-farilyaz-2136049172000469145.md` | https://x.com/farilyaz/status/2136049172000469145 |
