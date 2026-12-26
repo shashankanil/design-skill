@@ -230,5 +230,23 @@
     "source_url": "https://bklit.com/charts/gauge-chart",
     "fetched": "2026-12-12 (IST)",
     "bytes": 14445
+  },
+  {
+    "file": "snapshots/cloud-lab-lovis-vercel-app.md",
+    "source_url": "https://cloud-lab-lovis.vercel.app",
+    "fetched": "2026-12-20 (IST)",
+    "bytes": 11966
+  },
+  {
+    "file": "snapshots/github-lovisdotio-cloud-lab.md",
+    "source_url": "https://github.com/lovisdotio/cloud-lab",
+    "fetched": "2026-12-20 (IST)",
+    "bytes": 17530
+  },
+  {
+    "file": "snapshots/github-lovisdotio-cloud-lab-source.md",
+    "source_url": "https://github.com/lovisdotio/cloud-lab/tree/ca81df1",
+    "fetched": "2026-12-20 (IST)",
+    "bytes": 68707
   }
 ]

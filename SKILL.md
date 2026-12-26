@@ -17,12 +17,12 @@ Taste rules distilled from real UI, motion, typography, and brand examples curat
    (Core tags: `dither`, `dark`, `light`, `landing-page`, `product-ui`, `tool-ui`, `app-shell`, `motion`, `component`, `branding`, `typography`, `texture`, `3d`, `hero`, `destructive-action`, `data-viz`, `waveform`, `line-art`.)
 2. **Check `taste-log.md`**: Read the **Shashank's picks** table first. Any explicit pick there outranks bookmark-derived rules below. (Ignore rows under *Author reference picks* or empty templates.)
 3. **Read matching cards (text first)**: Open the relevant `examples/*.md` cards and read **The look and motion**, **What to steal**, and **Where it applies**. Only open screenshots (`examples/media/*-tweet.png`) or keyframes (`examples/media/keyframes/*.jpg`) when visual proportions, color, or motion detail remain ambiguous—do not burn context opening raw `.mp4` files unless strictly needed.
-4. **Apply rules & guardrails**: Follow R1–R7 (respecting each rule's *When to skip* boundary) and avoid every pattern in [Never](#5-never-ai-slop-patterns). Note that code snippets inside cards are reconstructions unless explicitly marked *"from the author's open skill"*.
+4. **Apply rules & guardrails**: Follow R1–R8 (respecting each rule's *When to skip* boundary) and avoid every pattern in [Never](#5-never-ai-slop-patterns). Note that code snippets inside cards are reconstructions unless explicitly marked *"from the author's open skill"* or *"from the author's open source"*.
 5. **Verify & cite**: Run the [Pre-ship checklist](#6-pre-ship-checklist) and state which card IDs you borrowed from.
 
 ### Review mode (auditing an existing UI or PR)
 1. **Check violations first**: Scan the UI against [Never](#5-never-ai-slop-patterns) and the [Pre-ship checklist](#6-pre-ship-checklist). Flag concrete failures (layout shift on toggle, competing accents, `ease-in` entrances, invented metrics, missing reduced-motion fallbacks).
-2. **Score against R1–R7**: Identify where the UI loses hierarchy, glanceability, or motion clarity—without forcing R1 texture or R5 custom worlds onto screens where they don't belong.
+2. **Score against R1–R8**: Identify where the UI loses hierarchy, glanceability, or motion clarity—without forcing R1 texture or R5 custom worlds onto screens where they don't belong.
 3. **Prescribe with cards**: For each major fix, cite a specific card ID from the [Card Index](#7-card-index) that demonstrates the target pattern.
 
 ## 2. Task-to-Rule Routing
@@ -35,9 +35,10 @@ Taste rules distilled from real UI, motion, typography, and brand examples curat
 | Progress / loading / several jobs running | R1, R4, R2 | `2131007582081040889`, `2120782192385355974`, `2128203597745934750` |
 | App shell / sidebar / tabs / native chrome | R4, R1, R3 | `2124186265461707055`, `2105712328272675109` |
 | Confirmation / deploy / destructive action | R4, R2, R3 | `2117502283894362219`, `2128203597745934750` |
-| Interactive control / toggle / voice input | R4, R5, R1 | `2120499148252438985`, `2125331380058091832` |
+| Interactive control / toggle / voice input | R4, R5, R1, R8 | `2120499148252438985`, `2125331380058091832` |
 | Story-led brand or craft page (scroll chapters) | R5, R6, R3 | `2130355135712743776`, `2130405009238139291`, `2125995984400654658` |
 | Brand visual / launch graphic / background | R1, R5, R6 | `2120901935129657517`, `2123935510276288717`, `2131033191956000855`, `2131178477298864165` |
+| Interactive scientific or technical visualization (simulation, renderer, explainer) | R8, R3, R4 | `2131825651758125216`, `2132864395357442438` |
 
 ## 3. Taste Rules
 
@@ -51,12 +52,12 @@ Lead with one large value or clear visual, align comparable items, and close wit
 - **Cards**: `2120782192385355974`, `2128120147001163989`, `2117502283894362219`, `2128203597745934750`, `2131033191956000855`, `2131007582081040889`, `2131419411852493147`
 
 ### R3. One element is the loudest
-On a neutral field, one hue or one high-contrast control marks the selection or primary action: a single blue outline on the shared slot, orange chips on grey, one orange accent per line drawing, or a single white pill on a dark card. Do not add a competing second accent.
-- **Cards**: `2128120147001163989`, `2120901935129657517`, `2128203597745934750`, `2128258242983940245`, `2131033191956000855`, `2130735479788372340`, `2131419411852493147`, `2132864395357442438`
+On a neutral field, one hue or one high-contrast control marks the selection or primary action: a single blue outline on the shared slot, orange chips on grey, one orange accent per line drawing, a single white pill on a dark card. Do not add a competing second accent.
+- **Cards**: `2128120147001163989`, `2120901935129657517`, `2128203597745934750`, `2128258242983940245`, `2131033191956000855`, `2130735479788372340`, `2131419411852493147`, `2132864395357442438`, `2131825651758125216`
 
 ### R4. Motion states a fact about the interaction
-Animate only to show progress, state change, or layout stability: hold-to-delete heat, a switch that changes the scene, a sidebar toggle that leaves tabs completely still (`0 px` shift), a waveform that hands off into text, a card resolving into its success state, or a template disk that slides into the computer and opens the template page. Never animate purely to decorate scroll.
-- **Cards**: `2117502283894362219`, `2120499148252438985`, `2124186265461707055`, `2125331380058091832`, `2128203597745934750`, `2120782192385355974`, `2131007582081040889`, `2131046813415170149`, `2132864395357442438`
+Animate only to show progress, state change, or layout stability: hold-to-delete heat, a switch that changes the scene, a sidebar toggle that leaves tabs completely still (`0 px` shift), a waveform that hands off into text, a card resolving into its success state, a template disk that slides into the computer and opens the template page, or seed shapes that assemble into a cloud as a slider moves and settle on their true positions. Never animate purely to decorate scroll.
+- **Cards**: `2117502283894362219`, `2120499148252438985`, `2124186265461707055`, `2125331380058091832`, `2128203597745934750`, `2120782192385355974`, `2131007582081040889`, `2131046813415170149`, `2132864395357442438`, `2131825651758125216`
 
 ### R5. Give the product its own world
 Build visuals from the product's actual subject: its vocabulary as pattern, its landscape as the control, a camera move through its setting, bespoke line art in one consistent language, or a mascot that reacts on hover. No stock heroes.
@@ -72,12 +73,16 @@ Show the actual product UI, crisp and readable, set into the hero art or scene: 
 - **When to skip**: Brand or craft pages with no software UI. The art still follows R5: stock statues and generic landscapes are not the product's world.
 - **Cards**: `2131046813415170149`, `2130729364656709791`, `2131033191956000855`, `2130735479788372340`
 
+### R8. Same subject, new condition
+When a control changes a condition (the light, the time of day, the scenario), keep the same subject, marks and chrome on screen, so what changes is that condition's effect: re-light the same object, or move the same marks to their new positions, instead of swapping in a new scene or redrawing the chart. The control itself does not reset the camera, axes or layout; motion already running, such as a slow camera drift, may continue.
+- **When to skip**: Controls that change the subject itself (another cloud family, another dataset) may reset the framing. Reset cleanly rather than keep a camera that no longer fits.
+- **Cards**: `2125995984400654658`, `2131825651758125216`, `2132864395357442438`
+
 ## 4. Watching (single example; promote when a second card agrees)
 
 - Present A and B variants side by side, clearly labeled, and state which you picked (`2125331380058091832`).
 - Voice waveform that hands its particles directly into the transcribed text (`2125331380058091832`; inspiration in `snapshots/Jakubantalik-2123457524070273426.md`).
 - Isometric line-art illustrations in one consistent language with a single orange accent replacing a 3D hero (`2128258242983940245`).
-- Time-of-day control that re-lights a 3D scene while UI chrome stays fixed (`2125995984400654658`).
 - Scroll story in 2–3 cut-out image planes: a title-card cover with no chrome, then one chapter per step or product, chrome reduced to a corner wordmark and 1–2 pills (`2130355135712743776`, `2130405009238139291`). Both come from the same open skill (`snapshots/github-google-gemini-demolab-nano-banana-parallax.md`), so they count as one source, and both are non-tech brand sites, which the Never item *Misplaced shaders / 3D* forbids. Promote only after an independent card agrees and Shashank decides whether illustrated image-plane parallax is exempt from that item.
 - One craft material as the rendering style for every illustration, pattern and the wordmark (cross-stitch, `2130405009238139291`).
 - Write the landing as a story arc first (what it is → why different → why safe → start), then allow at most two "wow" moments and keep everything else calm (`2131046813415170149`).
@@ -86,7 +91,11 @@ Show the actual product UI, crisp and readable, set into the hero art or scene: 
 - Slow-motion (0.1x) annotated breakdown with a measurable label (`0 px`) as the motion acceptance test (`2124186265461707055`).
 - Notched dial gauge: fine notches in one accent hue over a neutral track, one big number and a short label in the middle; the fill sweeps with no bounce and ruler ticks brighten as it passes; the gallery also offers patterned and dither fills (`2131419411852493147`).
 - One pixel or tile unit as the whole motion vocabulary of a brand film (dot-matrix globe, symbol-tile tunnel, orbiting squares on thin dotted paths): flat pastel units on grainy near-black, with a hard cut to an off-white world. The post names no product, so there is no product world behind it yet (`2131178477298864165`).
-- Brush to filter a chart: drag a dashed box, a live range label pinned to its edge ("7.5%–8.9% · $52–$188"), marks outside dim, release zooms the axes to the box; switching scenarios moves the same marks instead of redrawing (`2132864395357442438`).
+- Brush to filter a chart: drag a dashed box, a live range label pinned to its edge ("7.5%–8.9% · $52–$188"), marks outside dim, release zooms the axes to the box (`2132864395357442438`).
+- Pipeline inspector that explains from live data and says what is approximated: numbered diagnostic views in build order (seed geometry → distance field → voxels → erosion → shadows → scattering → composite), each with a heading, a formula, a data line, a graph read back from the live buffers, and only the controls that stage uses; a Compare slider wipes between the stage and the final image with a thin divider. Derive on-screen numbers from the code (Cloud Lab computes its counts and graph live but types its grid sizes as strings), and name the paper behind each term, where the code approximates it, and what is not simulated ("no fluid solver") (`2131825651758125216`).
+- Option previews on the user's own subject: the Lighting picker re-renders each rig on the current formation and settings in a separate small context, so the main view is not interrupted (`2131825651758125216`).
+- Point at the thing to set it: drag in the sky to place the sun (pointer → azimuth and elevation); exact sliders stay in the Adjust panel, and the tool's label follows the rig (Sun → Moon) (`2131825651758125216`).
+- Cheap while dragging, sharp at rest: low quality and a smaller pixel budget during an edit, average frames when paused and stop drawing once converged; reduced motion starts paused, and no WebGL 2 shows a message plus a film. Cloud Lab has no static mobile fallback, which the Never list still asks for (`2131825651758125216`).
 
 ## 5. Never (AI-slop patterns)
 
@@ -141,3 +150,4 @@ Verified against verbatim sources in `snapshots/never-sources/` (see `snapshots/
 | `2131419411852493147` | Bklit UI notched gauges: one number in a dial | `dark`, `light`, `component`, `data-viz`, `texture`, `dither`, `tool-ui` | `examples/2026-12-11-uixmat-2131419411852493147.md` | https://x.com/uixmat/status/2131419411852493147 |
 | `2131178477298864165` | Dot-and-tile brand motion: globe, tunnel and orbit from one pixel unit | `dark`, `light`, `dither`, `texture`, `motion`, `branding`, `3d` | `examples/2026-12-11-madtirth-2131178477298864165.md` | https://x.com/madtirth/status/2131178477298864165 |
 | `2132864395357442438` | Particle DCF chart: scenario reflow and brush-to-zoom | `dark`, `data-viz`, `tool-ui`, `motion`, `texture` | `examples/2026-12-15-UXzadriel-2132864395357442438.md` | https://x.com/UXzadriel/status/2132864395357442438 |
+| `2131825651758125216` | Cloud Lab: volumetric clouds with a stage-by-stage inspector, re-lighting and flight | `dark`, `3d`, `data-viz`, `tool-ui`, `motion` | `examples/2026-12-13-OdinLovis-2131825651758125216.md` | https://x.com/OdinLovis/status/2131825651758125216 |
