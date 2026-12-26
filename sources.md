@@ -1,11 +1,12 @@
 # Sources
 
-Bookmarks pulled from Shashank's X account on 6 Dec 2026 (IST). 74 bookmarks; 18 first judged design-related; 12 are actual design examples and have cards (3 more were cut on strict re-audit, see Skipped). Update 9 Dec 2026 (IST): 77 bookmarks, 3 new; 2 became cards, 1 skipped. Update 11 Dec 2026 (IST): 85 bookmarks, 8 new; 5 became cards, 3 skipped. Update 12 Dec 2026 (IST): 88 bookmarks, 3 new; 2 became cards, 1 skipped. "New" = added after the 21 Nov 2026 scan. Dates are IST.
+Bookmarks pulled from Shashank's X account on 6 Dec 2026 (IST). 74 bookmarks; 18 first judged design-related; 12 are actual design examples and have cards (3 more were cut on strict re-audit, see Skipped). Update 9 Dec 2026 (IST): 77 bookmarks, 3 new; 2 became cards, 1 skipped. Update 11 Dec 2026 (IST): 85 bookmarks, 8 new; 5 became cards, 3 skipped. Update 12 Dec 2026 (IST): 88 bookmarks, 3 new; 2 became cards, 1 skipped. "New" = added after the 21 Nov 2026 scan. Dates are IST. Update 17 Dec 2026 (IST): 92 bookmarks, 4 new; 1 card, 3 skipped.
 
-## Examples used (21)
+## Examples used (22)
 
 | | Author | Date (IST) | Role | One-line takeaway | Post | Card |
 | --- | --- | --- | --- | --- | --- | --- |
+| New (17 Dec) | @UXzadriel | 2026-12-15 21:14 | Rule-backing | A particle cloud chart where scenario switches move the same dots and a dashed brush box with a live range label filters and zooms. | https://x.com/UXzadriel/status/2132864395357442438 | examples/2026-12-15-UXzadriel-2132864395357442438.md |
 | New (12 Dec) | @uixmat | 2026-12-11 21:32 | Rule-backing | A dial of fine notches in one accent hue, one big number and a plain label in the middle, and a one-line consequence under the card. | https://x.com/uixmat/status/2131419411852493147 | examples/2026-12-11-uixmat-2131419411852493147.md |
 | New (12 Dec) | @madtirth | 2026-12-11 05:35 | Rule-backing | Build a whole brand film from one pixel or tile unit (dot-matrix globe, tile tunnel, orbiting squares) on grainy near-black. | https://x.com/madtirth/status/2131178477298864165 | examples/2026-12-11-madtirth-2131178477298864165.md |
 | New (11 Dec) | @owisixseven | 2026-12-10 20:52 | Rule-backing | Write the story arc first, allow two "wow" objects (mascots, floppy-disk templates), keep the rest calm; mockups are the live front-end. | https://x.com/owisixseven/status/2131046813415170149 | examples/2026-12-10-owisixseven-2131046813415170149.md |
@@ -34,6 +35,9 @@ Rule: only actual design examples count (a UI, motion, visual, layout or product
 
 | Author | Date (IST) | Post | Reason |
 | --- | --- | --- | --- |
+| @makisuo | 2026-12-14 17:52 | https://x.com/makisuo/status/2132451063848689931 | Judged 17 Dec 2026: an Effect/Rune UI adapter rendering 46 app states in 1.3 s; the value is the test harness speed, not the app design. Keyframes checked. |
+| @stopslopai | 2026-12-13 18:06 | https://x.com/stopslopai/status/2132092184308445690 | Judged 17 Dec 2026: a list of 10 UI libraries; a tool list, not a design shown. |
+| @Abmankendrick | 2026-12-13 15:21 | https://x.com/Abmankendrick/status/2132050646333362402 | Judged 17 Dec 2026: a list of design-system resource sites; a link list, not a design shown. |
 | @emilkowalski | 2026-12-11 22:52 | https://x.com/emilkowalski/status/2131439559682777407 | Judged 12 Dec 2026 (borderline): promotes his /emil-design-eng skill; the before/after clips (clip-path tab pill, damped drag, origin-aware menu, first-tooltip-only delay) are a demo of the skill, so the value is the tool. Its rules are already in the Never list. Keyframes checked. |
 | @leodev | 2026-12-11 22:09 | https://x.com/leodev/status/2131428550666494172 | Judged 11 Dec 2026: "let your agents dream every night" is an agent workflow idea; the image is a prompt in a terminal, not a design to copy. |
 | @tomkrcha | 2026-12-10 04:30 | https://x.com/tomkrcha/status/2130799830436020512 | Judged 11 Dec 2026: "Gemini 4 Neon rips for design" is model hype; the screens are model demo outputs and the value is the model. |

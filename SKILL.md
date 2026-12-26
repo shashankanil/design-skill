@@ -31,7 +31,7 @@ Taste rules distilled from real UI, motion, typography, and brand examples curat
 | --- | --- | --- |
 | Landing page / hero section | R5, R7, R6, R3 | `2128258242983940245`, `2131046813415170149`, `2125995984400654658`, `2120901935129657517` |
 | Product hero or launch film that shows the real UI | R7, R5, R6 | `2131046813415170149`, `2130729364656709791`, `2131033191956000855`, `2130735479788372340` |
-| Dashboard / tool UI / usage or data summary | R2, R3, R1 | `2120782192385355974`, `2128120147001163989`, `2131033191956000855`, `2131419411852493147` |
+| Dashboard / tool UI / usage or data summary | R2, R3, R1 | `2120782192385355974`, `2128120147001163989`, `2131033191956000855`, `2131419411852493147`, `2132864395357442438` |
 | Progress / loading / several jobs running | R1, R4, R2 | `2131007582081040889`, `2120782192385355974`, `2128203597745934750` |
 | App shell / sidebar / tabs / native chrome | R4, R1, R3 | `2124186265461707055`, `2105712328272675109` |
 | Confirmation / deploy / destructive action | R4, R2, R3 | `2117502283894362219`, `2128203597745934750` |
@@ -44,7 +44,7 @@ Taste rules distilled from real UI, motion, typography, and brand examples curat
 ### R1. Texture is the surface
 Use dither, halftone, dot-grid, letter-grid, or particle waveforms for backgrounds, hero objects, progress fills, empty states, and state transitions instead of generic gradients or heavy drop shadows. Keep resting text on flat, readable panels. Always give animated texture an off switch and honor `prefers-reduced-motion` (drop particles and glow first; keep progress fills and hover states).
 - **When to skip**: Dense forms, data tables, settings pages, or plain utility screens where texture competes with scannability.
-- **Cards**: `2128203597745934750`, `2123935510276288717`, `2105712328272675109`, `2120901935129657517`, `2120782192385355974`, `2125331380058091832`, `2131007582081040889`, `2131033191956000855`, `2131178477298864165`
+- **Cards**: `2128203597745934750`, `2123935510276288717`, `2105712328272675109`, `2120901935129657517`, `2120782192385355974`, `2125331380058091832`, `2131007582081040889`, `2131033191956000855`, `2131178477298864165`, `2132864395357442438`
 
 ### R2. Glanceable: one number or shape, then a sentence stating the consequence
 Lead with one large value or clear visual, align comparable items, and close with a plain-English sentence or direct action (e.g., *"Caches are using 46.8 GB..."*, *"Night for London (05:00)..."*, *"Your 412 links and 38 collections go with it."*, *"24 of 24 passed"* / *"Rollback 2.4.3, one click"*, *"34.3B"* / *"+5.2% this month"*).
@@ -52,11 +52,11 @@ Lead with one large value or clear visual, align comparable items, and close wit
 
 ### R3. One element is the loudest
 On a neutral field, one hue or one high-contrast control marks the selection or primary action: a single blue outline on the shared slot, orange chips on grey, one orange accent per line drawing, or a single white pill on a dark card. Do not add a competing second accent.
-- **Cards**: `2128120147001163989`, `2120901935129657517`, `2128203597745934750`, `2128258242983940245`, `2131033191956000855`, `2130735479788372340`, `2131419411852493147`
+- **Cards**: `2128120147001163989`, `2120901935129657517`, `2128203597745934750`, `2128258242983940245`, `2131033191956000855`, `2130735479788372340`, `2131419411852493147`, `2132864395357442438`
 
 ### R4. Motion states a fact about the interaction
 Animate only to show progress, state change, or layout stability: hold-to-delete heat, a switch that changes the scene, a sidebar toggle that leaves tabs completely still (`0 px` shift), a waveform that hands off into text, a card resolving into its success state, or a template disk that slides into the computer and opens the template page. Never animate purely to decorate scroll.
-- **Cards**: `2117502283894362219`, `2120499148252438985`, `2124186265461707055`, `2125331380058091832`, `2128203597745934750`, `2120782192385355974`, `2131007582081040889`, `2131046813415170149`
+- **Cards**: `2117502283894362219`, `2120499148252438985`, `2124186265461707055`, `2125331380058091832`, `2128203597745934750`, `2120782192385355974`, `2131007582081040889`, `2131046813415170149`, `2132864395357442438`
 
 ### R5. Give the product its own world
 Build visuals from the product's actual subject: its vocabulary as pattern, its landscape as the control, a camera move through its setting, bespoke line art in one consistent language, or a mascot that reacts on hover. No stock heroes.
@@ -86,6 +86,7 @@ Show the actual product UI, crisp and readable, set into the hero art or scene: 
 - Slow-motion (0.1x) annotated breakdown with a measurable label (`0 px`) as the motion acceptance test (`2124186265461707055`).
 - Notched dial gauge: fine notches in one accent hue over a neutral track, one big number and a short label in the middle; the fill sweeps with no bounce and ruler ticks brighten as it passes; the gallery also offers patterned and dither fills (`2131419411852493147`).
 - One pixel or tile unit as the whole motion vocabulary of a brand film (dot-matrix globe, symbol-tile tunnel, orbiting squares on thin dotted paths): flat pastel units on grainy near-black, with a hard cut to an off-white world. The post names no product, so there is no product world behind it yet (`2131178477298864165`).
+- Brush to filter a chart: drag a dashed box, a live range label pinned to its edge ("7.5%–8.9% · $52–$188"), marks outside dim, release zooms the axes to the box; switching scenarios moves the same marks instead of redrawing (`2132864395357442438`).
 
 ## 5. Never (AI-slop patterns)
 
@@ -139,3 +140,4 @@ Verified against verbatim sources in `snapshots/never-sources/` (see `snapshots/
 | `2131046813415170149` | tuyo landing: floppy-disk templates, mascots, code-built mockups | `light`, `landing-page`, `hero`, `motion`, `branding`, `product-ui` | `examples/2026-12-10-owisixseven-2131046813415170149.md` | https://x.com/owisixseven/status/2131046813415170149 |
 | `2131419411852493147` | Bklit UI notched gauges: one number in a dial | `dark`, `light`, `component`, `data-viz`, `texture`, `dither`, `tool-ui` | `examples/2026-12-11-uixmat-2131419411852493147.md` | https://x.com/uixmat/status/2131419411852493147 |
 | `2131178477298864165` | Dot-and-tile brand motion: globe, tunnel and orbit from one pixel unit | `dark`, `light`, `dither`, `texture`, `motion`, `branding`, `3d` | `examples/2026-12-11-madtirth-2131178477298864165.md` | https://x.com/madtirth/status/2131178477298864165 |
+| `2132864395357442438` | Particle DCF chart: scenario reflow and brush-to-zoom | `dark`, `data-viz`, `tool-ui`, `motion`, `texture` | `examples/2026-12-15-UXzadriel-2132864395357442438.md` | https://x.com/UXzadriel/status/2132864395357442438 |
