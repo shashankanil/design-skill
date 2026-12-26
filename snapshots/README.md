@@ -26,6 +26,9 @@ Local copies of every page a bookmarked post or card links to, so an agent never
 | bklit-gauge-chart.md | Bklit UI gauge gallery linked by the post (+ hero screenshot and og image in `media/`) | uixmat card |
 | cloud-lab-lovis-vercel-app.md | Cloud Lab live studio, rendered with WebGL 2 (+ 7 screenshots: hero, lighting picker, three inspector stages, 390 px, no-WebGL fallback), inspector stage table, browser checks, studio code notes | OdinLovis card |
 | github-lovisdotio-cloud-lab.md, github-lovisdotio-cloud-lab-source.md | Cloud Lab repo: facts, both READMEs and the engine, example and test source verbatim (MIT, commit `ca81df1`), plus what was checked against the three cited papers and a local run of the engine tests (+ page screenshot and `preview.jpg`) | OdinLovis card |
+| cuedesign-space.md | Cue component library site linked by @Alok619308 (+ hero screenshot) | Alok619308 card |
+| github-madewithcue-cuedesign.md | Cue open-source repo linked by @Alok619308 (+ hero screenshot) | Alok619308 card |
+| theo-2136618120941093268.md | T3 Code Wrapped video quoted by @theo's release post (+ mp4, keyframes) | theo card |
 | never-sources/ | Verbatim Never-list sources with licences (see ATTRIBUTION.md) | SKILL.md section 4 |
 
 Re-create with `tools/snapshot_page.py <slug>=<url>`.
