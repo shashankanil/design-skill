@@ -45,6 +45,8 @@ Rule: only actual design examples count (a UI, motion, visual, layout or product
 
 | Author | Date (IST) | Post | Reason |
 | --- | --- | --- | --- |
+| @trq212 | 2026-12-27 02:04 | https://x.com/trq212/status/2136923689232855137 | Judged 27 Dec 2026: a text-only prompt tip for avoiding slop; no design shown. |
+| @GeoffreyHuntley | 2026-12-26 07:11 | https://x.com/GeoffreyHuntley/status/2136638603979825655 | Judged 27 Dec 2026: a TV show recommendation, no media; not design. |
 | @theo | 2026-12-25 22:43 | https://x.com/theo/status/2136510743444885575 | Judged 26 Dec 2026: a meta post about a list of prompts; the quoted @stefangarofalo post is a performance-results write-up (CPU, RAM, CI times) shown as stat graphics. The value is the engineering result, not a design to copy. Images checked. |
 | @gkurttech | 2026-12-24 13:52 | https://x.com/gkurttech/status/2136014514784989589 | Tutorial/listicle video ("How to unslop your UI, part 1 — 10 things..."); skipped per tutorial filter rather than a real product UI showcase. Keyframes checked. |
 | @_GregoryMichael | 2025-07-31 21:19 | https://x.com/_GregoryMichael/status/1950946958178447477 | Sci-fi novel promo ("Chloe's Kingdom"); not a design example. |
