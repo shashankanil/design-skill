@@ -15,6 +15,7 @@ Recorded for context when a bookmarked post itself showed an A/B comparison. The
 | Date (IST) | A | B | Author's pick | Why |
 | --- | --- | --- | --- | --- |
 | 2026-11-25 | Voice input field, variant A (`examples/2026-11-25-sucodeee-2125331380058091832.md`) | Variant B (dot waveform) | B | Author: "I really like B" (SwiftUI & React). The still shows no visible difference; see keyframes/video. |
+| 2026-12-28 | FinTrack dashboard before (`examples/2026-12-28-stopslopai-2137500366803714526.md`) | FinTrack dashboard after | B | @stopslopai shows B as the "Unslopping" result: corrected spacing and alignment, darker sidebar text and redesigned cards. |
 
 ## Template for Shashank's picks
 
