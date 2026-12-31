@@ -35,39 +35,40 @@ Taste rules distilled from real UI, motion, typography, and brand examples curat
 | Progress / loading / several jobs running | R1, R4, R2 | `2131007582081040889`, `2120782192385355974`, `2128203597745934750` |
 | App shell / sidebar / tabs / native chrome | R4, R1, R2, R3 | `2124186265461707055`, `2134237364851740680`, `2105712328272675109`, `2137500366803714526` |
 | Confirmation / deploy / destructive action | R4, R2, R3 | `2117502283894362219`, `2128203597745934750`, `2135028312904814732` |
-| Interactive control / toggle / voice input / mobile onboarding | R4, R5, R3, R1, R8 | `2120499148252438985`, `2125331380058091832`, `2136280056049856848`, `2134559676234969494`, `2135347831326302366`, `2135028312904814732` |
+| Interactive control / toggle / voice input / mobile onboarding | R4, R5, R3, R1, R8 | `2120499148252438985`, `2125331380058091832`, `2136280056049856848`, `2134559676234969494`, `2135347831326302366`, `2135028312904814732`, `2138587958630285533` |
 | Story-led brand or craft page (scroll chapters) | R5, R6, R3, R9 | `2130355135712743776`, `2130405009238139291`, `2125995984400654658`, `2137254338087338438` |
 | Brand visual / launch graphic / background | R1, R5, R6 | `2120901935129657517`, `2123935510276288717`, `2131033191956000855`, `2131178477298864165`, `2136514671033331735`, `2137254338087338438` |
 | Interactive scientific or technical visualization (simulation, renderer, explainer) | R8, R3, R4 | `2131825651758125216`, `2132864395357442438` |
-| Series of products, merch or collection chapters | R9, R5, R6 | `2137269023096336678`, `2130405009238139291`, `2136624883949842679` |
+| Series of products, merch or collection chapters | R9, R5, R6 | `2137269023096336678`, `2130405009238139291`, `2136624883949842679`, `2138213062759084507` |
+| AI chat / generative answers | R2, R1, R4, R5, R9 | `2138213062759084507`, `2105712328272675109`, `2136280056049856848` |
 
 ## 3. Taste Rules
 
 ### R1. Texture is the surface
 Use dither, halftone, dot-grid, letter-grid, or particle waveforms for backgrounds, hero objects, progress fills, empty states, and state transitions instead of generic gradients or heavy drop shadows. Keep resting text on flat, readable panels. Always give animated texture an off switch and honor `prefers-reduced-motion` (drop particles and glow first; keep progress fills and hover states).
 - **When to skip**: Dense forms, data tables, settings pages, or plain utility screens where texture competes with scannability.
-- **Cards**: `2128203597745934750`, `2123935510276288717`, `2105712328272675109`, `2120901935129657517`, `2120782192385355974`, `2125331380058091832`, `2131007582081040889`, `2131033191956000855`, `2131178477298864165`, `2132864395357442438`, `2134237364851740680`, `2135028312904814732`, `2135661345726947384`, `2136049172000469145`, `2136514671033331735`, `2136280056049856848`, `2137500366803714526`, `2137254338087338438`
+- **Cards**: `2128203597745934750`, `2123935510276288717`, `2105712328272675109`, `2120901935129657517`, `2120782192385355974`, `2125331380058091832`, `2131007582081040889`, `2131033191956000855`, `2131178477298864165`, `2132864395357442438`, `2134237364851740680`, `2135028312904814732`, `2135661345726947384`, `2136049172000469145`, `2136514671033331735`, `2136280056049856848`, `2137500366803714526`, `2137254338087338438`, `2138213062759084507`
 
 ### R2. Glanceable: one number or shape, then a sentence stating the consequence
 Lead with one large value or clear visual, align comparable items, and close with a plain-English sentence or direct action (e.g., *"Caches are using 46.8 GB..."*, *"Night for London (05:00)..."*, *"Your 412 links and 38 collections go with it."*, *"24 of 24 passed"* / *"Rollback 2.4.3, one click"*, *"34.3B"* / *"+5.2% this month"*).
-- **Cards**: `2120782192385355974`, `2128120147001163989`, `2117502283894362219`, `2128203597745934750`, `2131033191956000855`, `2131007582081040889`, `2131419411852493147`, `2134237364851740680`, `2135028312904814732`, `2135661345726947384`, `2136049172000469145`, `2136624883949842679`, `2137500366803714526`
+- **Cards**: `2120782192385355974`, `2128120147001163989`, `2117502283894362219`, `2128203597745934750`, `2131033191956000855`, `2131007582081040889`, `2131419411852493147`, `2134237364851740680`, `2135028312904814732`, `2135661345726947384`, `2136049172000469145`, `2136624883949842679`, `2137500366803714526`, `2138587958630285533`, `2138213062759084507`
 
 ### R3. One element is the loudest
 On a neutral field, one hue or one high-contrast control marks the selection or primary action: a single blue outline on the shared slot, orange chips on grey, one orange accent per line drawing, a single white pill on a dark card. Do not add a competing second accent.
-- **Cards**: `2128120147001163989`, `2120901935129657517`, `2128203597745934750`, `2128258242983940245`, `2131033191956000855`, `2130735479788372340`, `2131419411852493147`, `2132864395357442438`, `2131825651758125216`, `2134237364851740680`, `2134559676234969494`, `2135028312904814732`, `2135661345726947384`, `2136049172000469145`
+- **Cards**: `2128120147001163989`, `2120901935129657517`, `2128203597745934750`, `2128258242983940245`, `2131033191956000855`, `2130735479788372340`, `2131419411852493147`, `2132864395357442438`, `2131825651758125216`, `2134237364851740680`, `2134559676234969494`, `2135028312904814732`, `2135661345726947384`, `2136049172000469145`, `2138587958630285533`
 
 ### R4. Motion states a fact about the interaction
 Animate only to show progress, state change, or layout stability: hold-to-delete heat, a switch that changes the scene, a sidebar toggle that leaves tabs completely still (`0 px` shift), a waveform that hands off into text, a card resolving into its success state, a template disk that slides into the computer and opens the template page, or seed shapes that assemble into a cloud as a slider moves and settle on their true positions. Never animate purely to decorate scroll.
-- **Cards**: `2117502283894362219`, `2120499148252438985`, `2124186265461707055`, `2125331380058091832`, `2128203597745934750`, `2120782192385355974`, `2131007582081040889`, `2131046813415170149`, `2132864395357442438`, `2131825651758125216`, `2135028312904814732`, `2135347831326302366`, `2135661345726947384`, `2136049172000469145`, `2136280056049856848`, `2137254338087338438`
+- **Cards**: `2117502283894362219`, `2120499148252438985`, `2124186265461707055`, `2125331380058091832`, `2128203597745934750`, `2120782192385355974`, `2131007582081040889`, `2131046813415170149`, `2132864395357442438`, `2131825651758125216`, `2135028312904814732`, `2135347831326302366`, `2135661345726947384`, `2136049172000469145`, `2136280056049856848`, `2137254338087338438`, `2138587958630285533`, `2138213062759084507`
 
 ### R5. Give the product its own world
 Build visuals from the product's actual subject: its vocabulary as pattern, its landscape as the control, a camera move through its setting, bespoke line art in one consistent language, or a mascot that reacts on hover. No stock heroes.
 - **Balance with R6 & Never**: Keep surrounding chrome quiet, and never use shaders, scroll scenes, or procedural 3D on non-software/tech/gaming sites (cafes, shops, hotels, studios, or general services).
-- **Cards**: `2120901935129657517`, `2120499148252438985`, `2105712328272675109`, `2125995984400654658`, `2128258242983940245`, `2130405009238139291`, `2130355135712743776`, `2131046813415170149`, `2130735479788372340`, `2131033191956000855`, `2134559676234969494`, `2135347831326302366`, `2136514671033331735`, `2137269023096336678`, `2137254338087338438`
+- **Cards**: `2120901935129657517`, `2120499148252438985`, `2105712328272675109`, `2125995984400654658`, `2128258242983940245`, `2130405009238139291`, `2130355135712743776`, `2131046813415170149`, `2130735479788372340`, `2131033191956000855`, `2134559676234969494`, `2135347831326302366`, `2136514671033331735`, `2137269023096336678`, `2137254338087338438`, `2138587958630285533`, `2138213062759084507`
 
 ### R6. Big, confident type on a quiet field
 Use one headline in a single typeface, few competing elements, generous negative space, and small pills for secondary controls.
-- **Cards**: `2120901935129657517`, `2125995984400654658`, `2128258242983940245`, `2130355135712743776`, `2131046813415170149`, `2131033191956000855`, `2134559676234969494`, `2135347831326302366`, `2136624883949842679`
+- **Cards**: `2120901935129657517`, `2125995984400654658`, `2128258242983940245`, `2130355135712743776`, `2131046813415170149`, `2131033191956000855`, `2134559676234969494`, `2135347831326302366`, `2136624883949842679`, `2138213062759084507`
 
 ### R7. Put the real UI inside the art
 Show the actual product UI, crisp and readable, set into the hero art or scene: a device floating in a world made from what the product makes, a dashboard sitting behind foreground hills, UI cards on the brand texture, phone mockups that are the live front-end rather than PNGs. The art carries the mood; the UI carries the proof. Art may overlap the UI's edge for depth, never its content.
@@ -77,12 +78,12 @@ Show the actual product UI, crisp and readable, set into the hero art or scene: 
 ### R8. Same subject, new condition
 When a control changes a condition (the light, the time of day, the scenario), keep the same subject, marks and chrome on screen, so what changes is that condition's effect: re-light the same object, or move the same marks to their new positions, instead of swapping in a new scene or redrawing the chart. The control itself does not reset the camera, axes or layout; motion already running, such as a slow camera drift, may continue.
 - **When to skip**: Controls that change the subject itself (another cloud family, another dataset) may reset the framing. Reset cleanly rather than keep a camera that no longer fits.
-- **Cards**: `2125995984400654658`, `2131825651758125216`, `2132864395357442438`, `2135028312904814732`
+- **Cards**: `2125995984400654658`, `2131825651758125216`, `2132864395357442438`, `2135028312904814732`, `2138587958630285533`
 
 ### R9. One frame for a series
 When presenting a series (products, merch, chapters, recap slides), repeat the same layout and placement for every item and vary the artwork, palette or content within it. Ten garments shown as worn-in-context on the left and a product shot on the same neutral ground on the right, three brand chapters with copy left and object right, and recap slides with headline and chart each read as one collection.
 - **When to skip**: A single hero or unrelated screens that serve different tasks.
-- **Cards**: `2137269023096336678`, `2130405009238139291`, `2136624883949842679`
+- **Cards**: `2137269023096336678`, `2130405009238139291`, `2136624883949842679`, `2138213062759084507`
 
 ## 4. Watching (single example; promote when a second card agrees)
 
@@ -115,6 +116,9 @@ When presenting a series (products, merch, chapters, recap slides), repeat the s
 - Fixed illustrated banner pinned above a scrolling, narrow text column: the banner dissolves into a new scene in the same rendering style for each section, and its edges fade into the page as sparse pixels (`2137254338087338438`).
 - Merch with a quiet front and an expressive back: a small chest wordmark, and one large back graphic built from the brand mark in the garment's own material (appliqué, knit, piping, print) (`2137269023096336678`).
 - Nested sidebar navigation drawn as a thin branching guide, with dark readable child labels and right-aligned counts; the redesign fixes spacing and alignment before changing icons and colours (`2137500366803714526`).
+
+- Sunlight rendered onto the seat map: as a flight advances on the satellite map, the same 3D seats change from pale to amber light; the selected seat turns blue, its column letter gets a white circle, and the pinned button names the seat ("Choose seat 31F") (`2138587958630285533`).
+- Live answer while typing: a small dotted shape above the chat input grows into the answer before sending; dots rearrange to explain the result, such as one disc splitting into four for a shared bill (`2138213062759084507`).
 
 ## 5. Never (AI-slop patterns)
 
@@ -182,3 +186,5 @@ Verified against verbatim sources in `snapshots/never-sources/` (see `snapshots/
 | `2137254338087338438` | funinkina.com: fixed stippled landscape banner morphing between sections on scroll | `light`, `landing-page`, `hero`, `motion`, `texture`, `dither`, `typography`, `portfolio` | `examples/2026-12-27-funinkina-2137254338087338438.md` | https://x.com/funinkina/status/2137254338087338438 |
 | `2137269023096336678` | AI-brand merch: small chest marks, large back graphics, repeated worn-and-flat diptych | `branding`, `texture`, `typography`, `line-art`, `product-design`, `merch` | `examples/2026-12-28-ethanplusai-2137269023096336678.md` | https://x.com/ethanplusai/status/2137269023096336678 |
 | `2137500366803714526` | FinTrack dashboard redesign: measured spacing fixes, tinted sidebar and dotted balance chart | `light`, `product-ui`, `tool-ui`, `app-shell`, `data-viz`, `dither`, `motion`, `before-after` | `examples/2026-12-28-stopslopai-2137500366803714526.md` | https://x.com/stopslopai/status/2137500366803714526 |
+| `2138587958630285533` | Flight seat picker: sunlight moves across the cabin as the flight advances | `dark`, `product-ui`, `component`, `motion`, `3d` | `examples/2026-12-31-PostiauxCharles-2138587958630285533.md` | https://x.com/PostiauxCharles/status/2138587958630285533 |
+| `2138213062759084507` | AI chat: dotted answer illustrations form while the user types | `light`, `dark`, `product-ui`, `component`, `motion`, `texture`, `data-viz`, `typography` | `examples/2026-12-31-startlinebuilds-2138213062759084507.md` | https://x.com/startlinebuilds/status/2138213062759084507 |
